@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T14:39:14.414125+00:00",
+ "generated_at": "2026-12-22T00:13:29.977049+00:00",
  "categories": {
   "pokecen": [
    {
@@ -8,7 +8,18 @@
     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1SWnFNcTVjUjg5WmlqZ29zcTVDZWNVa2dRTzZJRlh0NFFjN0U2RWFkVi1WV2pGSFIwV2ZqUkFzUE95Y19udnViaW1kNV8?oc=5",
     "source": "SNKRDUNK",
     "snippet": "",
-    "ts": "2026-12-21T11:51:09+00:00",
+    "ts": "2026-12-21T19:24:09+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
+    "id": "a1b8a01604ca3050",
+    "title": "【ポケカ】30th CELEBRATION(30th セレブレーション)の予約・抽選情報まとめ【9/15更新】 | スニーカーダンク",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE16Y1BNa2hNSWxFV2JrY1hqWVE0WEFYZXphTFVIQXJSWjJvUjNvNV9xUWRsWFE5RklTY3BnWDJYaUVWaUhMdmI1ZnRfdWg?oc=5",
+    "source": "SNKRDUNK",
+    "snippet": "",
+    "ts": "2026-12-21T16:28:35+00:00",
     "type": "news",
     "guide": true,
     "summary": ""
@@ -44,28 +55,6 @@
     "ts": "2026-12-21T06:47:24+00:00",
     "type": "news",
     "guide": false,
-    "summary": ""
-   },
-   {
-    "id": "a1b8a01604ca3050",
-    "title": "【ポケカ】30th CELEBRATION(30th セレブレーション)の予約・抽選情報まとめ【9/15更新】 | スニーカーダンク",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE16Y1BNa2hNSWxFV2JrY1hqWVE0WEFYZXphTFVIQXJSWjJvUjNvNV9xUWRsWFE5RklTY3BnWDJYaUVWaUhMdmI1ZnRfdWg?oc=5",
-    "source": "SNKRDUNK",
-    "snippet": "",
-    "ts": "2026-12-21T04:43:54+00:00",
-    "type": "news",
-    "guide": true,
-    "summary": ""
-   },
-   {
-    "id": "ac66eaff0e985da5",
-    "title": "【ポケカ】スターターセットex「イーブイex」「ゾロア&ゾロアークex」「ニャオハ&マスカーニャex」の予約・抽選情報まとめ【7/23更新】",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9KT3RUcXlaVjlfZnQxN1dnNy1IU3RuTmtKWVdIYjFFZlJQcUhkX0JueDllYmhlOVIwZlRyRlc3UFhBWFJXMWxvRHppSi0?oc=5",
-    "source": "SNKRDUNK",
-    "snippet": "",
-    "ts": "2026-12-20T19:11:50+00:00",
-    "type": "news",
-    "guide": true,
     "summary": ""
    },
    {
@@ -192,12 +181,56 @@
   ],
   "pokeca": [
    {
+    "id": "226c5563e89c22cd",
+    "title": "【ポケカ】ハドウシーカーの予約・抽選情報まとめ【11/26更新】 | スニーカーダンク",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBCb3A0WnB6T1FOZnZLeTZJR2hQSlIzcXlCLWYxT0NzQlZSbHpvVWFiTl9qM0laRE1hM0VWb2hCRUc1eVdaT0ZKWW0walI?oc=5",
+    "source": "SNKRDUNK",
+    "snippet": "",
+    "ts": "2026-12-21T20:53:04+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
+    "id": "8a5a3db51b38f540",
+    "title": "【ポケカ】30th CELEBRATIONの再販はいつ？再販入荷情報まとめ【12/21更新】",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1SWnFNcTVjUjg5WmlqZ29zcTVDZWNVa2dRTzZJRlh0NFFjN0U2RWFkVi1WV2pGSFIwV2ZqUkFzUE95Y19udnViaW1kNV8?oc=5",
+    "source": "SNKRDUNK",
+    "snippet": "",
+    "ts": "2026-12-21T19:24:09+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
     "id": "d699bace7c9ff6a2",
     "title": "【ポケカ】ホワイトフレアの当たりランキング/買取相場/封入率/予約抽選/値段まとめ",
     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE94WTZMX1pRc1pJaE91eXFuVU9STGtRTnNxcnR1NFF5bUM5Sy1JZE9Wd2JlQ2JLUU1HY0habGFZNVUxeWNiWHpiSDVDZ3g?oc=5",
     "source": "SNKRDUNK",
     "snippet": "",
-    "ts": "2026-12-21T11:42:35+00:00",
+    "ts": "2026-12-21T18:32:30+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
+    "id": "69dc55b45010e45e",
+    "title": "【ポケカ】ストームエメラルダの収録カードリスト一覧",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE02ZjcyVHdWeHdPWElUaFl5S1BvQWlHS2lRQXNtejRTbGFteG5WR2JzcVA0WF91SzRsWVhLYmdWUGdwREpEbFNWVTJZUmM?oc=5",
+    "source": "SNKRDUNK",
+    "snippet": "",
+    "ts": "2026-12-21T16:46:11+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
+    "id": "a1b8a01604ca3050",
+    "title": "【ポケカ】30th CELEBRATION(30th セレブレーション)の予約・抽選情報まとめ【9/15更新】 | スニーカーダンク",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE16Y1BNa2hNSWxFV2JrY1hqWVE0WEFYZXphTFVIQXJSWjJvUjNvNV9xUWRsWFE5RklTY3BnWDJYaUVWaUhMdmI1ZnRfdWg?oc=5",
+    "source": "SNKRDUNK",
+    "snippet": "",
+    "ts": "2026-12-21T16:28:35+00:00",
     "type": "news",
     "guide": true,
     "summary": ""
@@ -225,34 +258,12 @@
     "summary": ""
    },
    {
-    "id": "226c5563e89c22cd",
-    "title": "【ポケカ】ハドウシーカーの予約・抽選情報まとめ【11/26更新】 | スニーカーダンク",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBCb3A0WnB6T1FOZnZLeTZJR2hQSlIzcXlCLWYxT0NzQlZSbHpvVWFiTl9qM0laRE1hM0VWb2hCRUc1eVdaT0ZKWW0walI?oc=5",
-    "source": "SNKRDUNK",
-    "snippet": "",
-    "ts": "2026-12-21T09:01:22+00:00",
-    "type": "news",
-    "guide": true,
-    "summary": ""
-   },
-   {
     "id": "eacae26564913381",
     "title": "【ポケカ】ストームエメラルダの予約・抽選情報まとめ【7/30更新】 | スニーカーダンク",
     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5rYTVkODVGUUtEZXhCQkRRUjMwc2dkRmFVX3NyWU03OWFhczF6QnNEQnJ4UXJyOWRRb1c4RnVyWXpOWWF6dnV0YW9TUTY?oc=5",
     "source": "SNKRDUNK",
     "snippet": "",
     "ts": "2026-12-21T08:33:40+00:00",
-    "type": "news",
-    "guide": true,
-    "summary": ""
-   },
-   {
-    "id": "1da2d0ade2026812",
-    "title": "【ポケカ】ロケット団の栄光の当たりランキング/買取相場/封入率/予約抽選/値段まとめ",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBwLTZ0Rm5GUUd5Y2ZyNmlTcEY1TXFjWTFlTTZIemJ1ODd6WDdPYzZoRlF0T3hWalFQMFhLaXBJSU9pVjFMRzZyNzF0REk?oc=5",
-    "source": "SNKRDUNK",
-    "snippet": "",
-    "ts": "2026-12-21T07:54:54+00:00",
     "type": "news",
     "guide": true,
     "summary": ""
@@ -266,50 +277,6 @@
     "ts": "2026-12-21T06:47:24+00:00",
     "type": "news",
     "guide": false,
-    "summary": ""
-   },
-   {
-    "id": "a1b8a01604ca3050",
-    "title": "【ポケカ】30th CELEBRATION(30th セレブレーション)の予約・抽選情報まとめ【9/15更新】 | スニーカーダンク",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE16Y1BNa2hNSWxFV2JrY1hqWVE0WEFYZXphTFVIQXJSWjJvUjNvNV9xUWRsWFE5RklTY3BnWDJYaUVWaUhMdmI1ZnRfdWg?oc=5",
-    "source": "SNKRDUNK",
-    "snippet": "",
-    "ts": "2026-12-21T04:43:54+00:00",
-    "type": "news",
-    "guide": true,
-    "summary": ""
-   },
-   {
-    "id": "8a5a3db51b38f540",
-    "title": "【ポケカ】30th CELEBRATIONの再販はいつ？再販入荷情報まとめ【12/21更新】",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1SWnFNcTVjUjg5WmlqZ29zcTVDZWNVa2dRTzZJRlh0NFFjN0U2RWFkVi1WV2pGSFIwV2ZqUkFzUE95Y19udnViaW1kNV8?oc=5",
-    "source": "SNKRDUNK",
-    "snippet": "",
-    "ts": "2026-12-21T03:45:35+00:00",
-    "type": "news",
-    "guide": true,
-    "summary": ""
-   },
-   {
-    "id": "4e455dcc6ef9b51d",
-    "title": "【ポケカ】MEGAドリームexの当たりランキング/買取相場/封入率/レア別相場/値段まとめ",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5ORGhjTjl0SWRUeU01T3UzVzYxZ0tWVjV0b2Y1ZWhfWGRVVm9yTFVBa2h1ZUZabHMwckdiUnlpZVF2VVFBQXBUemYwcnA?oc=5",
-    "source": "SNKRDUNK",
-    "snippet": "",
-    "ts": "2026-12-21T03:44:48+00:00",
-    "type": "news",
-    "guide": true,
-    "summary": ""
-   },
-   {
-    "id": "015d38ec380eddb1",
-    "title": "【ポケカ】30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキーの収録カード・再販抽選情報まとめ",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5hMW53cGE2X2J5UDNaLWRXTkIwaGV0UzZNaC1wYUVSZVNtTWZqenpFMWUyYUpuZDZsZFlkXzFNOXpnMnd3VXB2RElJQU0?oc=5",
-    "source": "SNKRDUNK",
-    "snippet": "",
-    "ts": "2026-12-21T03:40:23+00:00",
-    "type": "news",
-    "guide": true,
     "summary": ""
    },
    {
@@ -330,6 +297,17 @@
     "source": "SNKRDUNK",
     "snippet": "",
     "ts": "2026-12-20T09:42:06+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
+    "id": "aee48acbe1b6d3ea",
+    "title": "【ポケカ】ストームエメラルダの当たりランキングTOP20/買取相場/封入率/レア別相場/値段まとめ | スニーカーダンク",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5sUWhxTXl5Z1ZsS3UxSlhPcnd3NzlScGpRYmpVdmpXMThkdFM1Y294QmNKY2p5VmwtNnF1T0pGVUl2SWJDemxMUUY3ams?oc=5",
+    "source": "SNKRDUNK",
+    "snippet": "",
+    "ts": "2026-12-20T08:00:00+00:00",
     "type": "news",
     "guide": true,
     "summary": ""
@@ -357,17 +335,6 @@
     "summary": ""
    },
    {
-    "id": "201254bf3f7e3b03",
-    "title": "【ポケカ】ハドウシーカーの当たりランキング/買取相場/カードリスト/封入率/予約抽選/値段まとめ",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1wOU1YellPR0t6em5jMVp6TVZzaEFyZVRHaGFxZ3hvVTFoZDRkVkI3LWpoUWtFdDJHeHVSZFdlNkZmTng2ZG83d2ZfT28?oc=5",
-    "source": "SNKRDUNK",
-    "snippet": "",
-    "ts": "2026-12-19T08:00:00+00:00",
-    "type": "news",
-    "guide": true,
-    "summary": ""
-   },
-   {
     "id": "6e814be549e5ef7c",
     "title": "【公式】ポケモンカードゲーム AI Battle Challenge頂上決戦",
     "link": "https://www.youtube.com/watch?v=LDFkMyIntV8",
@@ -375,6 +342,17 @@
     "snippet": "12月18日（金）にプレミア公開した「ポケモンカードゲーム AI Battle Challenge頂上決戦」のアーカイブだよ！\n\nポケモンカードゲームのプレイを競う、AIエージェントの開発コンテスト「ポケモンカードゲーム AI Battle Challenge（ポケカABC）」。\n第一ラウンドに参加した6,807チームの中から勝ち上がった上位8チームのAIが、決勝トーナメントで頂点を競ったよ。\n\n※番組内の対戦は、AI同士の対戦を見やすくするために、AIが選んだ行動を、人間が代理で実際のカードを使ってプレイしています。\n\n0:00 オープニング\n3:13 出演者紹介・大会ルール\n5:44 準々",
     "ts": "2026-12-18T11:00:11+00:00",
     "type": "video",
+    "guide": false,
+    "summary": ""
+   },
+   {
+    "id": "6c37139e25e1ba0b",
+    "title": "【12月18日】今日はGBC『ポケモンカードGB』の発売28周年！",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4xWWF6TGZQeU9BejFfc2J1SXBPSmJ5aFJIeHlKY2VPa251YVJXVnRRZUJsOFNtSXN5ZGdiNXhSS3dmWDNqOUF1Q0pHdk7SAUtBVV95cUxOR205ejJIcEVoTzJoQmMydV9SeXY0ME92RnVLTTVwVWZwTXVOaWxMY0pHTWpxSjZSczJoZTN6cmt0Q1h6Q1VwUlZaNVk?oc=5",
+    "source": "ゲームドライブ",
+    "snippet": "",
+    "ts": "2026-12-17T23:00:00+00:00",
+    "type": "news",
     "guide": false,
     "summary": ""
    },
@@ -489,6 +467,17 @@
     "summary": ""
    },
    {
+    "id": "ad7caa04f60a7225",
+    "title": "【ポケカ】楽天の抽選販売は明日（12/14）9時59分終了。30周年パックやハドウシーカー、スペシャルデッキセットMEGA、ストームエメラルダなど",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB0Sks1b3o3eTZBMW44ZDF5aEo1a2U0VkJGNmJxR2ZFcnI1bkl6dzZzeUV6LURuOVNqbVNnRUJmeUlVV2tjdF81N1R3UXVIREJGV09tU3VKcw?oc=5",
+    "source": "ファミ通",
+    "snippet": "",
+    "ts": "2026-12-14T00:59:00+00:00",
+    "type": "news",
+    "guide": false,
+    "summary": ""
+   },
+   {
     "id": "1dcaad6bac048def",
     "title": "【一人称対戦】新弾のブロロローム採用でアクセル全開なメガドリュウズexデッキを解説対戦【ポケカ/ポケモンカード/ハドウシーカー】",
     "link": "https://www.youtube.com/watch?v=SM9KV0vuOBU",
@@ -496,17 +485,6 @@
     "snippet": "ライチュ梅川目線でお届けする対戦動画、第二弾！\n拡張パック「ハドウシーカー」収録のブロロロームを採用したメガドリュウズexデッキで対戦！\n\n＜ポケモンカードゲームの最新情報や対戦動画などをUPします！＞\nチャンネル登録よろしくね☆ミ\nhttps://www.youtube.com/@PokecaCH\n\n▼この動画の関連動画はコチラ！\nhttps://youtu.be/4p1Ktrtuwhk\n\n\n☆ポケカを始めてみたい方はこの動画でルールを覚えよう！☆\nhttps://youtu.be/3Ixc4sKaABA\n★「ポケポケとポケカの違い」まとめ★\nhttps://youtu.be/dRqILG_",
     "ts": "2026-12-13T10:00:04+00:00",
     "type": "video",
-    "guide": false,
-    "summary": ""
-   },
-   {
-    "id": "ad7caa04f60a7225",
-    "title": "【ポケカ】楽天の抽選販売は明日（12/14）9時59分終了。30周年パックやハドウシーカー、スペシャルデッキセットMEGA、ストームエメラルダなど",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB0Sks1b3o3eTZBMW44ZDF5aEo1a2U0VkJGNmJxR2ZFcnI1bkl6dzZzeUV6LURuOVNqbVNnRUJmeUlVV2tjdF81N1R3UXVIREJGV09tU3VKcw?oc=5",
-    "source": "ファミ通",
-    "snippet": "",
-    "ts": "2026-12-13T08:00:00+00:00",
-    "type": "news",
     "guide": false,
     "summary": ""
    },
@@ -519,6 +497,17 @@
     "ts": "2026-12-12T10:00:35+00:00",
     "type": "video",
     "guide": false,
+    "summary": ""
+   },
+   {
+    "id": "cb63750e26a08db2",
+    "title": "【ポケカ】ストームエメラルダの再販はいつ？再販入荷情報まとめ【12/11更新】",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5IU3RDRThKZ1hOVWF6WGExMDNTZHJTQ3pMVHdGSnBPUzFzVHpvZGszZ0N6aUJFaW1JeW1Lbmw4emhhXzhFdzRBa2hXTGY?oc=5",
+    "source": "SNKRDUNK",
+    "snippet": "",
+    "ts": "2026-12-11T08:00:00+00:00",
+    "type": "news",
+    "guide": true,
     "summary": ""
    }
   ],
@@ -571,7 +560,7 @@
     "id": "c418d39eac6ab8a6",
     "title": "【キャンペーン】「ニューイヤー2027」",
     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1XLUhwX041Tmg5UEpfbGlLWW0tMG9wUG9KN0dPbVhWUlRrVC1DRVF1MmF4UURjeEcxbHpiTnJlWExXa1pvS0FBOFZtbHp6MmhXcGFBdUN0d2VhS1lnTkNqMTVGcVRyemtCNkp5OFU2Z2l4TFZSWW9NZkFRYw?oc=5",
-    "source": "ポケモンスリープ 公式サイト",
+    "source": "ポケモンスリープ公式サイト",
     "snippet": "",
     "ts": "2026-12-16T03:07:03+00:00",
     "type": "news",
@@ -612,6 +601,17 @@
     "summary": ""
    },
    {
+    "id": "8c9dae7b4c6b87ef",
+    "title": "『ポケスリ』“ニューイヤー2027”開催決定。年末年始の睡眠調査も公開",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xQW5aZS1XUFhSRHJaWWxjb1lFV0NMNlZqd1RTSURzTjgzVGhOemowQXVIRjNzc2ZLY1JhajM1R0E4cDZSS3ZKamF6ekVoTVFMS09lNnY5a2thdw?oc=5",
+    "source": "電撃オンライン",
+    "snippet": "",
+    "ts": "2026-12-16T03:00:00+00:00",
+    "type": "news",
+    "guide": false,
+    "summary": ""
+   },
+   {
     "id": "0396fd7adb010145",
     "title": "『Pokémon Sleep』3年のデータで判明！ 大晦日は最遅就寝、三が日は最長睡眠…年末年始に潜む「睡眠リズムの崩れ」",
     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBpUFZZb1BoVjJ6SjZJRjE5bDdnM2JsS1dVWWYwdlQ0WVZIVC1UYlFMY01WRWk5QjlocXEwV0hWV1cyY3dYY2dFUTBNT1ZiN2RESUZTQ1pWRkExaHBfcElVY1RzbDNtQm5PeWgzTWlVOHhHMUV60gGIAUFVX3lxTE1kcEw2clN4Um95NDdKc05CdzE4dUluMmdkYkE2RVZKMC1wU3ZobUdSWTZ1UE05SnhZbFd3ek9IT2dIUkt6Ry01WVRrVkdfaXQwbWlQd0REZEZjVUJoY3FJWkxGSDh0cUdMcW1nblo0dEdYc3lyX055R29SejB3a0dLMThzRG10ek8?oc=5",
@@ -621,9 +621,141 @@
     "type": "news",
     "guide": false,
     "summary": ""
+   },
+   {
+    "id": "1d1aefb8f46e63f9",
+    "title": "『Pokémon Sleep』日本ユーザーの年末年始の睡眠データを公開！大晦日は3年連続で最も就寝時刻が遅い日に",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5IR0g2QWxFLTFoTWxMTGhQTGM5OGZFS1RMd3Z4RF9ENzB5bmQ3TDZpV3BLdDB3UmNBdlJLLVkwaVZNTnpCZHdjMWltZlRTT0dDbTdsb0lBYmtUUQ?oc=5",
+    "source": "GameWith",
+    "snippet": "",
+    "ts": "2026-12-16T01:53:03+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
+    "id": "b68f411af0a0a994",
+    "title": "【イベント】「ホリデー2026：ダブルゆめのかけらリサーチ」",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE04LUlIMTVPWG9zM1dBR1ZDZGNLV2xXRXVWOHAzT29ITWZ0d1lsOTBXS2Z1Uk9hTXFFMXEtXzU3eHJLdTV1NTdKZm9JLXdVbHZDSzY4MnhWdmFkZ25Ga2laMmtZYVQ0MFU1alY3Yk0wV0p3d09TeWRVNHIySQ?oc=5",
+    "source": "ポケモンスリープ公式サイト",
+    "snippet": "",
+    "ts": "2026-12-08T08:00:00+00:00",
+    "type": "news",
+    "guide": false,
+    "summary": ""
    }
   ],
   "pokopia": [
+   {
+    "id": "d0765ad75ceb8689",
+    "title": "【ぽこあポケモン】DLC第2弾のストーリー攻略｜どきどきデコレーション【ぽこポケ】",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5sTHlVSGVjUVZWOVVlWm8yOWItVUYwTWxDdmphdEZTbEhGMTdVRzB4MDJqWDNTM3RKZExXX2hycFMyTk5vMDlHNk54MmFVeThS?oc=5",
+    "source": "GameWith",
+    "snippet": "",
+    "ts": "2026-12-21T23:06:09+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
+    "id": "1a27ed74a8c86a7a",
+    "title": "【ぽこあポケモン】DLC第2弾の追加ポケモン一覧(全20種)｜どきどき図鑑【ぽこポケ】",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA2TF9UUVM1NEZqb2J5c0tiRjMxLWVldWZMSHBWNmpIYlNEbG5yTGlfX0gwTWlIRFZsc2RpNFdLZW1Cb2R3SEd6NEd1M1dEOFRM?oc=5",
+    "source": "GameWith",
+    "snippet": "",
+    "ts": "2026-12-21T22:39:12+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
+    "id": "4ecbd4b3c91aacd0",
+    "title": "【ぽこあポケモン】クレセリアの出現場所と仲間にする方法【ぽこポケ】",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9NSWpTaklYUV9ocjM2dEwyQ2lLNXhIYVVRalhEVDViVFdSZG9LNl9RbjF4WGtSQTlpOFBqVmlBTlhnblliY1FNM2NRdXdrRFVU?oc=5",
+    "source": "GameWith",
+    "snippet": "",
+    "ts": "2026-12-21T20:41:24+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
+    "id": "aead27fb4bc8d3d2",
+    "title": "【ぽこあポケモン】DLCで追加された建物・建築キット一覧【ぽこポケ】",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE14aUZTWmpaRVpBempta0N5cXF5TkNfNUd2S3NkTTg4bDgtYzdDVUc0X3VCSlctOGRLTkhvTS1zTFg4THdNQWxacWtDQ25ReUND?oc=5",
+    "source": "GameWith",
+    "snippet": "",
+    "ts": "2026-12-21T20:06:07+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
+    "id": "3c1c6fb26e232408",
+    "title": "【ぽこあポケモン】追加コンテンツ(DLC)第2弾の攻略｜どきどきデコレーション【ぽこポケ】",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCSU5KdnFPbFh3SkRpQTR1YWNoNFdpXzRjWHd2YWRQVDNBQkYwSU5UVDkzVEMtN1FLZ3RwUmFSVEVwcm9kNnBockYwajZZek45?oc=5",
+    "source": "GameWith",
+    "snippet": "",
+    "ts": "2026-12-21T18:53:15+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
+    "id": "6ada1aa60613e1bf",
+    "title": "【ぽこあポケモン】マホイップ(めちゃもり)の生息地と得意なこと【ぽこポケ】",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9LMExWTzh0Q09nWHM1ZTJLWVM4SEtQazFEM1psRGdTbTJYNko1WGUwdU9aaHFSTmRDZlluNWxXMlZKNmJNU2YzYTFSV0ttRUVS?oc=5",
+    "source": "GameWith",
+    "snippet": "",
+    "ts": "2026-12-21T18:48:08+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
+    "id": "eb64eb2c2e5553a4",
+    "title": "【ぽこあポケモン】DLCで追加された服・ファッション一覧【ぽこポケ】",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5hbWc0RFJBcWlRRFh4cld6SjN3Z3BCRGhQeXhDcXJlaHoyRGxvZDJ0WS0zRmZUVVR6dzZ4dklpc2p1LUcxZkNLLXVkZzd2Wkly?oc=5",
+    "source": "GameWith",
+    "snippet": "",
+    "ts": "2026-12-21T17:19:12+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
+    "id": "98fa36fa824d5ffc",
+    "title": "【ぽこあポケモン】DLC追加生息地図鑑一覧【ぽこポケ】",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE40ODU5VkhYczhDZGRvWllySVVzUXJIVG1BMWNEQjljMXZOcVByaVRUdmVzV1RZbGl3SUlEdkxZNXFpSGQ5ZU95SGI1dFdzdkVa?oc=5",
+    "source": "GameWith",
+    "snippet": "",
+    "ts": "2026-12-21T16:03:19+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
+    "id": "a1773685fbab0851",
+    "title": "【ぽこあポケモン】ドダイトスぼんさいの入手方法と使い道【ぽこポケ】",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE13WF9Ba0FERTJOdXM4N1dnQWllVk9aZkFiNko5M1RhOUFuSkMtdXJTU2xsWWVTN01fY2lxdlBqYmpvQkI0eDk3VVlXS2Exd3Na?oc=5",
+    "source": "GameWith",
+    "snippet": "",
+    "ts": "2026-12-21T15:55:10+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
+    "id": "a621d2c01b2bb116",
+    "title": "【ぽこあポケモン】DLC追加クラフトレシピ一覧【ぽこポケ】",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1YNVE2dDFpY0FSTjNPTm84b083RWFGYjJ4anhCWUdmbEhmTDV3NzFUeFRUTjJWSk42MFdGTDNhUzdjSFFSS0RvMWZ5V05mczdJ?oc=5",
+    "source": "GameWith",
+    "snippet": "",
+    "ts": "2026-12-21T13:59:07+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
    {
     "id": "de1162e3e04f36b4",
     "title": "【ぽこあポケモン】デリバードのギフトあつめの攻略と進め方【ぽこポケ】",
@@ -631,6 +763,17 @@
     "source": "GameWith",
     "snippet": "",
     "ts": "2026-12-21T10:42:18+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
+    "id": "d5bd572d79a6fc6f",
+    "title": "【ぽこあポケモン】無線送電棒のレシピの入手方法と使い道【ぽこポケ】",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5PVUFJSlpUUTB5YVpGNjVZRnl0aFpzd25rSmhLTmx1dHNpWnFwQmZ5MERFS2ZaYlAwZko3SnRzNHE5TVNfVkZKOExmYjcwVmVt?oc=5",
+    "source": "GameWith",
+    "snippet": "",
+    "ts": "2026-12-21T10:15:27+00:00",
     "type": "news",
     "guide": true,
     "summary": ""
@@ -647,12 +790,12 @@
     "summary": ""
    },
    {
-    "id": "3c1c6fb26e232408",
-    "title": "【ぽこあポケモン】追加コンテンツ(DLC)第2弾の攻略｜どきどきデコレーション【ぽこポケ】",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCSU5KdnFPbFh3SkRpQTR1YWNoNFdpXzRjWHd2YWRQVDNBQkYwSU5UVDkzVEMtN1FLZ3RwUmFSVEVwcm9kNnBockYwajZZek45?oc=5",
+    "id": "55bd085c2ef0ae6c",
+    "title": "【ぽこあポケモン】あかいギフトボックスの効率的な集め方と使い道【ぽこポケ】",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBFdGRXbjI0MmxwSjZLNW9Xbi1TUmszX2FFNDlyZDR4ZDYteWNIb0NpM0VVblFBSlJ6czZfYUl0SGFua3NpQktqNS1SUDczVnRU?oc=5",
     "source": "GameWith",
     "snippet": "",
-    "ts": "2026-12-21T09:33:52+00:00",
+    "ts": "2026-12-21T09:22:11+00:00",
     "type": "news",
     "guide": true,
     "summary": ""
@@ -669,45 +812,34 @@
     "summary": ""
    },
    {
-    "id": "98fa36fa824d5ffc",
-    "title": "【ぽこあポケモン】DLC追加生息地図鑑一覧【ぽこポケ】",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE40ODU5VkhYczhDZGRvWllySVVzUXJIVG1BMWNEQjljMXZOcVByaVRUdmVzV1RZbGl3SUlEdkxZNXFpSGQ5ZU95SGI1dFdzdkVa?oc=5",
+    "id": "4e7a33dab1018bee",
+    "title": "【ぽこあポケモン】カジッチュのみついりりんごあつめの攻略と進め方【ぽこポケ】",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9STUdjSTNkRUFaWkdKbExyWWkwVndZenZqX3JhZmdYemViQ3JOVnpSMlFxb09OREprbkJDSnlSX3VJVWtwWjhTQjUtVDZfbjAx?oc=5",
     "source": "GameWith",
     "snippet": "",
-    "ts": "2026-12-21T09:14:09+00:00",
+    "ts": "2026-12-21T09:11:05+00:00",
     "type": "news",
     "guide": true,
     "summary": ""
    },
    {
-    "id": "d5bd572d79a6fc6f",
-    "title": "【ぽこあポケモン】無線送電棒のレシピの入手方法と使い道【ぽこポケ】",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5PVUFJSlpUUTB5YVpGNjVZRnl0aFpzd25rSmhLTmx1dHNpWnFwQmZ5MERFS2ZaYlAwZko3SnRzNHE5TVNfVkZKOExmYjcwVmVt?oc=5",
+    "id": "a562c49d3707ad6b",
+    "title": "【ぽこあポケモン】しろいギフトボックスの効率的な集め方と使い道【ぽこポケ】",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1BbmVxVXdacndId1QtUVlMR0hUTndHdlFucEIzZEJLZmlNUDFzc3B6UURtVXN4WFNFX1A4Q1hqUWJaR05qVWpXcm1rcTM3OGJw?oc=5",
     "source": "GameWith",
     "snippet": "",
-    "ts": "2026-12-21T08:41:34+00:00",
+    "ts": "2026-12-21T09:11:03+00:00",
     "type": "news",
     "guide": true,
     "summary": ""
    },
    {
-    "id": "1a27ed74a8c86a7a",
-    "title": "【ぽこあポケモン】DLC第2弾の追加ポケモン一覧(全20種)｜どきどき図鑑【ぽこポケ】",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA2TF9UUVM1NEZqb2J5c0tiRjMxLWVldWZMSHBWNmpIYlNEbG5yTGlfX0gwTWlIRFZsc2RpNFdLZW1Cb2R3SEd6NEd1M1dEOFRM?oc=5",
+    "id": "835a291e45f4216f",
+    "title": "【ぽこあポケモン】デリバードの生息地と得意なこと【ぽこポケ】",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBmaFRQdm9oa3NNZjdaTmplZVVHQnFxaXgtdG5vSlczUm54aDVHWVpWMVE2ek5aZjRwMHJjc3hXQ1dCbkJFUllMWHFILXE5c09W?oc=5",
     "source": "GameWith",
     "snippet": "",
-    "ts": "2026-12-21T08:37:28+00:00",
-    "type": "news",
-    "guide": true,
-    "summary": ""
-   },
-   {
-    "id": "d0765ad75ceb8689",
-    "title": "【ぽこあポケモン】DLC第2弾のストーリー攻略｜どきどきデコレーション【ぽこポケ】",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5sTHlVSGVjUVZWOVVlWm8yOWItVUYwTWxDdmphdEZTbEhGMTdVRzB4MDJqWDNTM3RKZExXX2hycFMyTk5vMDlHNk54MmFVeThS?oc=5",
-    "source": "GameWith",
-    "snippet": "",
-    "ts": "2026-12-21T08:18:13+00:00",
+    "ts": "2026-12-21T05:04:20+00:00",
     "type": "news",
     "guide": true,
     "summary": ""
@@ -724,12 +856,12 @@
     "summary": ""
    },
    {
-    "id": "4e7a33dab1018bee",
-    "title": "【ぽこあポケモン】カジッチュのみついりりんごあつめの攻略と進め方【ぽこポケ】",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9STUdjSTNkRUFaWkdKbExyWWkwVndZenZqX3JhZmdYemViQ3JOVnpSMlFxb09OREprbkJDSnlSX3VJVWtwWjhTQjUtVDZfbjAx?oc=5",
+    "id": "e3bea6824bfdfa89",
+    "title": "【ぽこあポケモン】ポケじゃらしのレシピと入手方法【ぽこポケ】",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB4dFZkQkNaaUgtYUx0cTZpM3lkMUY3NjFzRy1TelJsd3lWSjdPZktpVEtpcndReC0tdE81VGNtRnFBSHRPVmdGZ1IxQ0RqUnpO?oc=5",
     "source": "GameWith",
     "snippet": "",
-    "ts": "2026-12-20T15:28:17+00:00",
+    "ts": "2026-12-20T17:28:34+00:00",
     "type": "news",
     "guide": true,
     "summary": ""
@@ -754,17 +886,6 @@
     "ts": "2026-12-20T07:57:58+00:00",
     "type": "news",
     "guide": false,
-    "summary": ""
-   },
-   {
-    "id": "a621d2c01b2bb116",
-    "title": "【ぽこあポケモン】DLC追加クラフトレシピ一覧【ぽこポケ】",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1YNVE2dDFpY0FSTjNPTm84b083RWFGYjJ4anhCWUdmbEhmTDV3NzFUeFRUTjJWSk42MFdGTDNhUzdjSFFSS0RvMWZ5V05mczdJ?oc=5",
-    "source": "GameWith",
-    "snippet": "",
-    "ts": "2026-12-20T06:50:20+00:00",
-    "type": "news",
-    "guide": true,
     "summary": ""
    },
    {
@@ -801,17 +922,6 @@
     "summary": ""
    },
    {
-    "id": "eb64eb2c2e5553a4",
-    "title": "【ぽこあポケモン】DLCで追加された服・ファッション一覧【ぽこポケ】",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5hbWc0RFJBcWlRRFh4cld6SjN3Z3BCRGhQeXhDcXJlaHoyRGxvZDJ0WS0zRmZUVVR6dzZ4dklpc2p1LUcxZkNLLXVkZzd2Wkly?oc=5",
-    "source": "GameWith",
-    "snippet": "",
-    "ts": "2026-12-19T07:11:09+00:00",
-    "type": "news",
-    "guide": true,
-    "summary": ""
-   },
-   {
     "id": "86036da7b8e82a10",
     "title": "話題の『ぽこ あ ポケモン』付録は可愛すぎて争奪戦！フルコンプしたい♡ピカチュウのポーチ",
     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1JenZXZFJqdFdvc05BYmRsNk1mTG9nMzhTOHN6R2NDbjNRcVppaHpZVmJaSWZ6WDkteHdxdGMzY25ZdDNlZjVEMWVBRGpfMUFHUEFKY3cwVzNqems?oc=5",
@@ -831,6 +941,17 @@
     "ts": "2026-12-18T15:21:29+00:00",
     "type": "news",
     "guide": false,
+    "summary": ""
+   },
+   {
+    "id": "0766b1957791a386",
+    "title": "【ぽこあポケモン】DLC新伝説・幻のポケモン一覧と出会い方【ぽこポケ】",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8zTU9jNmg4Y0Fram1FaS1ERzBfd0N5VXViZ2hPVjlIOUhEUjlPaTJEdkM5YjFWVVdRQXFYeFJaSVhwZzd4SXNqWVBmSlZ3QXpT?oc=5",
+    "source": "GameWith",
+    "snippet": "",
+    "ts": "2026-12-18T14:35:05+00:00",
+    "type": "news",
+    "guide": true,
     "summary": ""
    },
    {
@@ -854,108 +975,185 @@
     "type": "news",
     "guide": false,
     "summary": ""
-   },
-   {
-    "id": "c2c250c8e9c8fa6c",
-    "title": "＃1４ クリスマスイベント 楽しもう！ その後はポケモン図鑑コンプリート目指したい！ 雑談配信 【ぽこあポケモン】 【switch２】【女性実況】",
-    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE43cDNodUhSYm9lbFJFc2xMYjUtakt4ZWxVa0FGdGktS2lCSkZRV1RHY1VscGVIY0hWcklJ?oc=5",
-    "source": "Howl.link",
-    "snippet": "",
-    "ts": "2026-12-18T10:00:24+00:00",
-    "type": "news",
-    "guide": false,
-    "summary": ""
-   },
-   {
-    "id": "1a04d70af4fbe0a9",
-    "title": "【ぽこあポケモン】りんごキッチンの出現ポケモンと必要アイテム【ぽこポケ】",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5hVTFlTW9RT1RWS0FHdGo5VFlRM3VnQXZmMTdxS21nQ09NVEJwMERpWDlsVW9TZUY3NXBCXzZ3S2ZPOVdtekx5Z25xcnFZUHNR?oc=5",
-    "source": "GameWith",
-    "snippet": "",
-    "ts": "2026-12-18T08:46:28+00:00",
-    "type": "news",
-    "guide": true,
-    "summary": ""
-   },
-   {
-    "id": "51f9f6f5a4d63454",
-    "title": "「ぽこ あ ポケモン」思わず共感してしまう“のんびり“な遊び方を決める企画「N-1グランプリ」がスタート！",
-    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE93cUFJcTJ6UGFhaFBxdkhvcTctZGVBUktfcFM0QnFkVXJqQ0haZXBPbm1OUUg1Q3lxOHVJa2VLWGItUUttQTVfUnAwWFdwenE2eVp2aw?oc=5",
-    "source": "Gamer",
-    "snippet": "",
-    "ts": "2026-12-18T05:32:00+00:00",
-    "type": "news",
-    "guide": false,
-    "summary": ""
-   },
-   {
-    "id": "bd18684678d990f8",
-    "title": "『ぽこ あ ポケモン』のんびりあるあるを選ぶ「N-1グランプリ」が12月18日より開催！ 街作りに役立つアイテムの配信も",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9INk9NbGc0bzQxbjdmNjROZ1E2MU1pUV9ld0Zzd2QwdFQzTGszcHRzQnc3bVBjR1BOS0NRbVl6cHVLUzNESGU1S2dtVjRuNkVMYkE?oc=5",
-    "source": "Nintendo DREAM WEB",
-    "snippet": "",
-    "ts": "2026-12-18T03:09:48+00:00",
-    "type": "news",
-    "guide": false,
-    "summary": ""
-   },
-   {
-    "id": "8b1e19ac83128fa1",
-    "title": "【ぽこあポケモン】カジッチュの生息地と得意なこと【ぽこポケ】",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBYc0xCVjRkanRvOXdNOHBvUDB3UW45cDVJeVpfWXJZWkFqX3hnMlpuNHE2MUdudlV2bnZLNllzR3JIcnVrVXRuR2pSTXEyUUJa?oc=5",
-    "source": "GameWith",
-    "snippet": "",
-    "ts": "2026-12-17T20:07:08+00:00",
-    "type": "news",
-    "guide": true,
-    "summary": ""
-   },
-   {
-    "id": "cd9a271875c39bcc",
-    "title": "アニメ化してほしいゲームは？【家庭用編】「ぽこ あ ポケモン」「ゼルダの伝説」「大逆転裁判」…新展開が続く人気シリーズに注目！＜26年下半期版",
-    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBmbFVrcjlaZWFocDR6NXV0Q0RKRXhRU1l2a1QxRjg5Zzd2UnVpcy1ZYTBGdkw4dVpRSXlqNnlXZFFHRVcxVUFFVEw3NWp5SjlOTXlLNE8wY1VoR0R6bHRrRVhn?oc=5",
-    "source": "アニメ！アニメ！",
-    "snippet": "",
-    "ts": "2026-12-17T09:15:03+00:00",
-    "type": "news",
-    "guide": false,
-    "summary": ""
-   },
-   {
-    "id": "619b1a4d405034d8",
-    "title": "アニメ化してほしいゲームは？【家庭用編】「ぽこ あ ポケモン」「ゼルダの伝説」「大逆転裁判」…新展開が続く人気シリーズに注目！＜26年下半期版＞",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ2Qwcl9LNTJZSkQtS1hSVlV4dTdBbWxPNEJxMDhHSGxRcTlnNkQwWnI0aWM4QVY1dGRIa2UwMXhJbnRVWUNXWkpLUmtPZGxKM0VNWUlLcXNuVmJNaXRmamRQU0c1VVd1enFhX2cybW5mVTVCR1NfN3RKMVhKNFlkY2FSTEMxQnMwbTJIZDln?oc=5",
-    "source": "Yahoo!ニュース",
-    "snippet": "",
-    "ts": "2026-12-17T09:15:03+00:00",
-    "type": "news",
-    "guide": false,
-    "summary": ""
-   },
-   {
-    "id": "24ed603f54fff936",
-    "title": "ピカチュウが耳がぱたぱた動く激かわポーチに！ セブンでも買える『ぽこ あ ポケモン』新作ムックをレビュー",
-    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBER3JxQmxOMS15VlJFekV0VmVEUFJBTmxoTzU5NFd1aDFESUZMZG5rVnBPUjY3NkMweEFLelRMWGlxWGprcUlPelJ0NnczWWlWdnViVkxTZzQ2dlhTVFRj?oc=5",
-    "source": "ぴあエンタメ情報",
-    "snippet": "",
-    "ts": "2026-12-17T09:00:00+00:00",
-    "type": "news",
-    "guide": false,
-    "summary": ""
-   },
-   {
-    "id": "e24a2b3069201dff",
-    "title": "【ぽこあポケモン】うみぞこのゆめしまの伝説ポケモンと行き方【ぽこポケ】",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE50MF9DWVJHUzROOEk5b01abEVrcUpFMWloUXZ3UFc5MHZKdThSZ1JEREZXZXFUVUtPalRFd1ZGWHB4alpfTFE5eVNXUjNYaVQy?oc=5",
-    "source": "GameWith",
-    "snippet": "",
-    "ts": "2026-12-17T04:29:25+00:00",
-    "type": "news",
-    "guide": true,
-    "summary": ""
    }
   ],
   "champions": [
+   {
+    "id": "f12a557aed80b750",
+    "title": "【ポケモンチャンピオンズ】ランクマ上位構築パーティ一覧(M-8構築記事)",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1kNVBkMWhUdHo4V1Jic256TGN0aERFVTR3NkRET0YzQ2ZoN0xBcXJCZjJHeThpVFc2a0lnRTB3Q3R2ajRjUE0zSlR4V2x1SElBbzFTOXlZcw?oc=5",
+    "source": "GameWith",
+    "snippet": "",
+    "ts": "2026-12-21T13:43:03+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
+    "id": "c2778cfe100e5e88",
+    "title": "【ポケモンチャンピオンズ】シャリタツの育成論と対策",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBIb0RiSFlnN2VhX1pHNzlOUTFjNzZQN1gwWUxkT2FidHk5UzRWNk5VaFlqS3pFWEdEdVRRbW5pSTlLeTdrRlMtTnRGRUlreEpWWTZaT3dRSQ?oc=5",
+    "source": "GameWith",
+    "snippet": "",
+    "ts": "2026-12-21T13:02:10+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
+    "id": "22aa250d532c8b4f",
+    "title": "【ポケモンチャンピオンズ】メガボーマンダの育成論と対策・パーティ",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1SSlY3Sm1haHVkT05rYTlWNkFjVzI0LTQtY0NseEt3NVdsM2I1TG1Cb00ydUpnbXIxaUJHdlF1dTkzWVk4MmhkajdnVWlvRUNwMzRsQXhiaw?oc=5",
+    "source": "GameWith",
+    "snippet": "",
+    "ts": "2026-12-21T12:59:58+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
+    "id": "926fda40227c83d2",
+    "title": "【ポケモンチャンピオンズ】ゴリランダーの育成論と対策・パーティ",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1KOGVoM0VZUlFQVXpzOGozQ0Z6cUdmblo3TFBNZGktMk5wbENET0wxdHN4N2ZseDBUNjBBZG9rd1dUOVBRSXhLb1BSZjBoeFZ3aGZEcHdRUQ?oc=5",
+    "source": "GameWith",
+    "snippet": "",
+    "ts": "2026-12-21T12:59:54+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
+    "id": "d36a7058ba9de654",
+    "title": "【ポケモンチャンピオンズ】ヘイラッシャの育成論と対策・パーティ",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE50NEJtNXhWRzhpVTAxWTdUMTZZZVBmY095bU91R0Z4ZHdGZ1BRNndZWlNWLXFHSlI1eWprZTdjZ3doaUpKOFZoQkVjMHktTFY5b1ViSUxQMA?oc=5",
+    "source": "GameWith",
+    "snippet": "",
+    "ts": "2026-12-21T12:59:01+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
+    "id": "1e3a53fc0c8daeb0",
+    "title": "【ポケモンチャンピオンズ】レジエレキの育成論と対策・パーティ",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Ea21WbVNXOVZmS0Jvc2dNZ2NqN3YtNjdEZGx2c095VXk4MnhVd0MybFowblFydWhaa1ZlWFc2eHdGaEFPbDAyQ3R2TW5qV2pIZW9jaG5vMA?oc=5",
+    "source": "GameWith",
+    "snippet": "",
+    "ts": "2026-12-21T12:56:42+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
+    "id": "7485327755da3228",
+    "title": "【ポケモンチャンピオンズ】セグレイブの育成論と対策・パーティ",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9oWHd2LUJLRWVlUGZnZEpmMVM3V2VDcnljbENMTVE1NzR2ZlZURVc4VC1Gd0tlaUdheDViUTlTanNMUHk1YmZwT1ZJR051SVdWblNIWWpKdw?oc=5",
+    "source": "GameWith",
+    "snippet": "",
+    "ts": "2026-12-21T12:56:05+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
+    "id": "a6fcc7c843178622",
+    "title": "【ポケモンチャンピオンズ】カラミンゴの育成論と対策",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE05cU5lcFdacmREUnozUTJLTWlwOUJsNXh5dF9zRDk5dGhuMndYRmZ2Yk5lUzFiamF5cDM0dUhpQ1VsdzdBOWkwYVJUYzhtekZfLXE2cHM3VQ?oc=5",
+    "source": "GameWith",
+    "snippet": "",
+    "ts": "2026-12-21T12:54:59+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
+    "id": "ccab377111a61327",
+    "title": "【ポケモンチャンピオンズ】フライゴンの育成論と対策",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1SNmRCOEg1WHlBVkpwQWFpMnh2WUl2TkxJUWJiQ1hiWk9DRzNzZktYbW1BaThUbXRkajh4VDA5ZkV5bVE0dFNmSnlxUFNBS1RRSnh2Zmw2MA?oc=5",
+    "source": "GameWith",
+    "snippet": "",
+    "ts": "2026-12-21T12:51:38+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
+    "id": "39e715cf74b56cc3",
+    "title": "【ポケモンチャンピオンズ】ザングースの育成論と対策",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0xWU1QbTJZMjgtek8zQU5BTUtGaEJvLTFxS21xV0xrYkZ4MkVVdm1JWmJBZjhlajVseUxpZDZYemNRSm9qMGdHUmhQM24zTENVUTY3a2hLOA?oc=5",
+    "source": "GameWith",
+    "snippet": "",
+    "ts": "2026-12-21T12:48:14+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
+    "id": "48851c3815c2823c",
+    "title": "【ポケモンチャンピオンズ】フォクスライの育成論と対策",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0wR1FaQzJ3c0lQRFJlZy04enhBQUc3eWlPWjRvaHVvZWFfMzE5bVZOOFdSS3otTHVVNXNoUXBwZnk1aHp2WmxJbjhYQUxZUWxzV0Q1cTdvOA?oc=5",
+    "source": "GameWith",
+    "snippet": "",
+    "ts": "2026-12-21T12:41:16+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
+    "id": "31cfc6542c649908",
+    "title": "【ポケモンチャンピオンズ】テラキオンの育成論と対策",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5oMF85OEcwd2ZwT09XWWpTa1hxeGRKa2w1M0FqeWdlU2NsakJCVEdrMWtpcjlvYXl3dUJZUWU0cTl5MVd6ODBDUGV3UUEweDJteU5LN010aw?oc=5",
+    "source": "GameWith",
+    "snippet": "",
+    "ts": "2026-12-21T12:30:08+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
+    "id": "8ed94877b0f785c0",
+    "title": "【ポケモンチャンピオンズ】メガラティアスの育成論と対策・パーティ",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9KVnc3T2VHeElSZDBJSDdaSFFCM1Nyc3pvdmg5MllPU2hvLVNSLXdta21FMFBTaHRiQjFZbDRoSHR0ZEhoejBQRHBiMVZTRHRPckt0amhyYw?oc=5",
+    "source": "GameWith",
+    "snippet": "",
+    "ts": "2026-12-21T12:29:01+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
+    "id": "1c25828b9ebfe3b6",
+    "title": "【ポケモンチャンピオンズ】メガガブリアスZの育成論と対策・パーティ",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1vNWNnRHFZdkNjMnQtVFJaTE1RU3h4OGZ6MldVdllGNEE1THBuU3JGYTJpTnVVUWtmMjVPTlZ1Y1pXQkV2MFhaeTg5SkdUMm85NEY3a1ozbw?oc=5",
+    "source": "GameWith",
+    "snippet": "",
+    "ts": "2026-12-21T12:28:16+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
+    "id": "726f2243f69c44db",
+    "title": "【ポケモンチャンピオンズ】砂パの構築と対策",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5aTHBFdVBrV2RDNnNQb2o3M3kweVdKc2xnaF9mMlE3V2hud3JYeXEtX0xiRW43TXBOSHlWY0xWaU52ZFhZRFBHZDl0QTJYeUtHN2xKZk5FTQ?oc=5",
+    "source": "GameWith",
+    "snippet": "",
+    "ts": "2026-12-21T12:27:33+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
+    "id": "dc251f5ceb378810",
+    "title": "【ポケモンチャンピオンズ】レジアイスの育成論と対策",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1TWGdjdk5RT2lxekh2RVowMlFuV2hna0o4TGVsZGZic2d6U2lveHJUZUN2c3M3NXJ0aVRUdW5nekJWbjZSTm1KWWJsdXZ3YmhEVzI0UmZsVQ?oc=5",
+    "source": "GameWith",
+    "snippet": "",
+    "ts": "2026-12-21T12:18:35+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
    {
     "id": "0d6b12c1e3e61675",
     "title": "【ポケモンチャンピオンズ】レギュレーションMDの追加されるポケモンと期間",
@@ -968,12 +1166,122 @@
     "summary": ""
    },
    {
+    "id": "184031f7c9a1501b",
+    "title": "【ポケモンチャンピオンズ】メガグソクムシャの育成論と対策・パーティ",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1nYjgxb0tmbmp2SmNLRjJ0TEVscE9FWWdTWS0wSzFva1R3dVE5ZWotWEt4MURPRE1ZTm1NYUNyNjE4MUR6blZjTEJHNVEzQVJRcV9lbkxyYw?oc=5",
+    "source": "GameWith",
+    "snippet": "",
+    "ts": "2026-12-21T12:14:52+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
+    "id": "17e0b9a54663791f",
+    "title": "【ポケモンチャンピオンズ】レジギガスの育成論と対策",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1PR2JLRzh5QWUxRzUtUGFnQnVSZkk4MnhjZmZfcDZieWtfUWJyZ1dmNkotNVJfZkJ5bFZuZnhLNV9aQ0dwemNKSjMtbTBfeDZHY2hGOFAzMA?oc=5",
+    "source": "GameWith",
+    "snippet": "",
+    "ts": "2026-12-21T12:13:47+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
+    "id": "1ade4b4b83ba60ea",
+    "title": "【ポケモンチャンピオンズ】ポリゴンＺの育成論と対策",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xZl9yZHFLVHpMYzBuXzRHb0YwMENib0RLWVYxNXBtQ3JfVGhuNG9hR3hPSzAyWF9mZ2xmT29hbC0xTmpHMkw1QXZaeU1KZE5HalktdmFQbw?oc=5",
+    "source": "GameWith",
+    "snippet": "",
+    "ts": "2026-12-21T12:13:32+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
+    "id": "93cfea8e7f261477",
+    "title": "【ポケモンチャンピオンズ】ZAとの連携特典と受け取り方",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE82czN1YXNjTkhRam5DVW45d3l6bm1HemVTSjQxUGR3ek1ZSEdGb3NPN2ZxalZDUUFwazB1bDUwTGxKMlRYbTRRWWltWWViRWdxRWd0c01hQQ?oc=5",
+    "source": "GameWith",
+    "snippet": "",
+    "ts": "2026-12-21T12:08:58+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
+    "id": "906b3398764c9122",
+    "title": "【ポケモンチャンピオンズ】メガヒードランの育成論と対策",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9lMXhzX0ZfN1d5UEU0eFo4S1p2NGRzMHQ0VzMzRXI0Zno3c29LdUpZVHlRMjVqOUpHSnBRblpaQTFONE9hek16RG5mN3VKdGV6X1FOVVlJaw?oc=5",
+    "source": "GameWith",
+    "snippet": "",
+    "ts": "2026-12-21T11:43:49+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
+    "id": "6597b72cdac5e001",
+    "title": "【ポケモンチャンピオンズ】エースバーンの育成論と対策",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xOXFpWGpIeWpvQ0VtdEtJOE82UjBDRms3Y1RwbkVyLWxKcUdNdDhLWG5xTUw1YUpWVEIyZEUwX1FwNEdaOWZrTDVYb1g1cm9UUEdBNkY3QQ?oc=5",
+    "source": "GameWith",
+    "snippet": "",
+    "ts": "2026-12-21T11:40:23+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
+    "id": "976a4e83fce5db95",
+    "title": "【ポケモンチャンピオンズ】サーフゴーの育成論と対策・パーティ",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9YRmZyR3NuaDllX3Q1THgtV3BSbENvTVRWbDA3dEV5VFF6VThENnVXVE9xSzY3S0daTzhfVkhPam5RbnpjWjNDQWhFLVJ3VjhIRHQyUks0MA?oc=5",
+    "source": "GameWith",
+    "snippet": "",
+    "ts": "2026-12-21T11:37:17+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
     "id": "48e5fa056ed03bcb",
     "title": "【ポケモンチャンピオンズ】レジドラゴの育成論と対策",
     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE03V0VVaDBfa1gtMTlvS1VuTFR3WkpFUWl3R0lGR0lYSE5mbF9ZNFF4RVl1VHFXZ3loOXlKcW5XeUFSLUZIQlNzOFN4NDlGOGdJcGpzUER6aw?oc=5",
     "source": "GameWith",
     "snippet": "",
     "ts": "2026-12-21T11:35:34+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
+    "id": "0cd7e4b1b11b1583",
+    "title": "【ポケモンチャンピオンズ】ダブル最強パーティランキング",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9td0tuUVlUU1hkM3dNQmRKeEpMNFQ1THIzS2cxc2dsY2w1QWt5a09XTDhPTkhiX2FlSWNWcVZrWllfWGlKMFJvSTFMRFh5MkZhWDFSckZHSQ?oc=5",
+    "source": "GameWith",
+    "snippet": "",
+    "ts": "2026-12-21T11:33:29+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
+    "id": "9536dba324dc0368",
+    "title": "タカチャン (@TakachanVtuber) on X",
+    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE41TDVzSDBBaTBVcE9vSTBPa29xcUZySGs5OTJCSlgxTE4zeWRSU1UwdllET0E1aVJqclZJ?oc=5",
+    "source": "Howl.link",
+    "snippet": "",
+    "ts": "2026-12-21T10:23:55+00:00",
+    "type": "news",
+    "guide": false,
+    "summary": ""
+   },
+   {
+    "id": "4d4201ee107e4d80",
+    "title": "【ポケモンチャンピオンズ】戦績と勝率の確認方法",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9xWlZkRjVFUEVBRXVEMzlUVjNPRzF0Q05rcWtQbXhZU0ZwYVBiRHdCQXVrZUNJeXU0Q0pVdXVQMU1NenJFOG14YWlDU0RBekdOU1NMS1VRWQ?oc=5",
+    "source": "GameWith",
+    "snippet": "",
+    "ts": "2026-12-21T09:55:00+00:00",
     "type": "news",
     "guide": true,
     "summary": ""
@@ -999,306 +1307,9 @@
     "type": "news",
     "guide": true,
     "summary": ""
-   },
-   {
-    "id": "17e0b9a54663791f",
-    "title": "【ポケモンチャンピオンズ】レジギガスの育成論と対策",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1PR2JLRzh5QWUxRzUtUGFnQnVSZkk4MnhjZmZfcDZieWtfUWJyZ1dmNkotNVJfZkJ5bFZuZnhLNV9aQ0dwemNKSjMtbTBfeDZHY2hGOFAzMA?oc=5",
-    "source": "GameWith",
-    "snippet": "",
-    "ts": "2026-12-21T08:10:30+00:00",
-    "type": "news",
-    "guide": true,
-    "summary": ""
-   },
-   {
-    "id": "c2778cfe100e5e88",
-    "title": "【ポケモンチャンピオンズ】シャリタツの育成論と対策",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBIb0RiSFlnN2VhX1pHNzlOUTFjNzZQN1gwWUxkT2FidHk5UzRWNk5VaFlqS3pFWEdEdVRRbW5pSTlLeTdrRlMtTnRGRUlreEpWWTZaT3dRSQ?oc=5",
-    "source": "GameWith",
-    "snippet": "",
-    "ts": "2026-12-21T08:09:30+00:00",
-    "type": "news",
-    "guide": true,
-    "summary": ""
-   },
-   {
-    "id": "22aa250d532c8b4f",
-    "title": "【ポケモンチャンピオンズ】メガボーマンダの育成論と対策・パーティ",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1SSlY3Sm1haHVkT05rYTlWNkFjVzI0LTQtY0NseEt3NVdsM2I1TG1Cb00ydUpnbXIxaUJHdlF1dTkzWVk4MmhkajdnVWlvRUNwMzRsQXhiaw?oc=5",
-    "source": "GameWith",
-    "snippet": "",
-    "ts": "2026-12-21T08:09:20+00:00",
-    "type": "news",
-    "guide": true,
-    "summary": ""
-   },
-   {
-    "id": "976a4e83fce5db95",
-    "title": "【ポケモンチャンピオンズ】サーフゴーの育成論と対策・パーティ",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9YRmZyR3NuaDllX3Q1THgtV3BSbENvTVRWbDA3dEV5VFF6VThENnVXVE9xSzY3S0daTzhfVkhPam5RbnpjWjNDQWhFLVJ3VjhIRHQyUks0MA?oc=5",
-    "source": "GameWith",
-    "snippet": "",
-    "ts": "2026-12-21T08:09:09+00:00",
-    "type": "news",
-    "guide": true,
-    "summary": ""
-   },
-   {
-    "id": "184031f7c9a1501b",
-    "title": "【ポケモンチャンピオンズ】メガグソクムシャの育成論と対策・パーティ",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1nYjgxb0tmbmp2SmNLRjJ0TEVscE9FWWdTWS0wSzFva1R3dVE5ZWotWEt4MURPRE1ZTm1NYUNyNjE4MUR6blZjTEJHNVEzQVJRcV9lbkxyYw?oc=5",
-    "source": "GameWith",
-    "snippet": "",
-    "ts": "2026-12-21T08:08:32+00:00",
-    "type": "news",
-    "guide": true,
-    "summary": ""
-   },
-   {
-    "id": "7485327755da3228",
-    "title": "【ポケモンチャンピオンズ】セグレイブの育成論と対策・パーティ",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9oWHd2LUJLRWVlUGZnZEpmMVM3V2VDcnljbENMTVE1NzR2ZlZURVc4VC1Gd0tlaUdheDViUTlTanNMUHk1YmZwT1ZJR051SVdWblNIWWpKdw?oc=5",
-    "source": "GameWith",
-    "snippet": "",
-    "ts": "2026-12-21T08:05:40+00:00",
-    "type": "news",
-    "guide": true,
-    "summary": ""
-   },
-   {
-    "id": "1e3a53fc0c8daeb0",
-    "title": "【ポケモンチャンピオンズ】レジエレキの育成論と対策・パーティ",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Ea21WbVNXOVZmS0Jvc2dNZ2NqN3YtNjdEZGx2c095VXk4MnhVd0MybFowblFydWhaa1ZlWFc2eHdGaEFPbDAyQ3R2TW5qV2pIZW9jaG5vMA?oc=5",
-    "source": "GameWith",
-    "snippet": "",
-    "ts": "2026-12-21T08:05:20+00:00",
-    "type": "news",
-    "guide": true,
-    "summary": ""
-   },
-   {
-    "id": "8ed94877b0f785c0",
-    "title": "【ポケモンチャンピオンズ】メガラティアスの育成論と対策・パーティ",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9KVnc3T2VHeElSZDBJSDdaSFFCM1Nyc3pvdmg5MllPU2hvLVNSLXdta21FMFBTaHRiQjFZbDRoSHR0ZEhoejBQRHBiMVZTRHRPckt0amhyYw?oc=5",
-    "source": "GameWith",
-    "snippet": "",
-    "ts": "2026-12-21T08:04:49+00:00",
-    "type": "news",
-    "guide": true,
-    "summary": ""
-   },
-   {
-    "id": "31cfc6542c649908",
-    "title": "【ポケモンチャンピオンズ】テラキオンの育成論と対策",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5oMF85OEcwd2ZwT09XWWpTa1hxeGRKa2w1M0FqeWdlU2NsakJCVEdrMWtpcjlvYXl3dUJZUWU0cTl5MVd6ODBDUGV3UUEweDJteU5LN010aw?oc=5",
-    "source": "GameWith",
-    "snippet": "",
-    "ts": "2026-12-21T08:04:36+00:00",
-    "type": "news",
-    "guide": true,
-    "summary": ""
-   },
-   {
-    "id": "1ade4b4b83ba60ea",
-    "title": "【ポケモンチャンピオンズ】ポリゴンＺの育成論と対策",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xZl9yZHFLVHpMYzBuXzRHb0YwMENib0RLWVYxNXBtQ3JfVGhuNG9hR3hPSzAyWF9mZ2xmT29hbC0xTmpHMkw1QXZaeU1KZE5HalktdmFQbw?oc=5",
-    "source": "GameWith",
-    "snippet": "",
-    "ts": "2026-12-21T08:04:31+00:00",
-    "type": "news",
-    "guide": true,
-    "summary": ""
-   },
-   {
-    "id": "d51eddadb0f979cf",
-    "title": "【ポケモンチャンピオンズ】メガシャリタツの育成論と対策",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1vdGlvOFR1dVVNbGplX2hERlVWTTFjWmEwSkd6LUtkdWQ2T0d1ajdhTTVUVlJhWE50RmZselBGSnV3MkMyRlhzWG1QQVExQkstemYzV1lvVQ?oc=5",
-    "source": "GameWith",
-    "snippet": "",
-    "ts": "2026-12-21T08:01:06+00:00",
-    "type": "news",
-    "guide": true,
-    "summary": ""
-   },
-   {
-    "id": "fb16500b1628091e",
-    "title": "【ポケモンチャンピオンズ】コバルオンの育成論と対策",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5FOWJLYzZyTlBTRGdWQ1J1SlhPRjFsM25kSnZSbV9ZMERyN1pKZ0RKdGU5X2EwSjlyTGFnSlRNMjhFbHlBVFVPVUg5YnQ5YURYN2V0R2E5Zw?oc=5",
-    "source": "GameWith",
-    "snippet": "",
-    "ts": "2026-12-21T08:00:18+00:00",
-    "type": "news",
-    "guide": true,
-    "summary": ""
-   },
-   {
-    "id": "d36a7058ba9de654",
-    "title": "【ポケモンチャンピオンズ】ヘイラッシャの育成論と対策・パーティ",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE50NEJtNXhWRzhpVTAxWTdUMTZZZVBmY095bU91R0Z4ZHdGZ1BRNndZWlNWLXFHSlI1eWprZTdjZ3doaUpKOFZoQkVjMHktTFY5b1ViSUxQMA?oc=5",
-    "source": "GameWith",
-    "snippet": "",
-    "ts": "2026-12-21T07:54:29+00:00",
-    "type": "news",
-    "guide": true,
-    "summary": ""
-   },
-   {
-    "id": "926fda40227c83d2",
-    "title": "【ポケモンチャンピオンズ】ゴリランダーの育成論と対策・パーティ",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1KOGVoM0VZUlFQVXpzOGozQ0Z6cUdmblo3TFBNZGktMk5wbENET0wxdHN4N2ZseDBUNjBBZG9rd1dUOVBRSXhLb1BSZjBoeFZ3aGZEcHdRUQ?oc=5",
-    "source": "GameWith",
-    "snippet": "",
-    "ts": "2026-12-21T07:37:03+00:00",
-    "type": "news",
-    "guide": true,
-    "summary": ""
-   },
-   {
-    "id": "6597b72cdac5e001",
-    "title": "【ポケモンチャンピオンズ】エースバーンの育成論と対策",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8xOXFpWGpIeWpvQ0VtdEtJOE82UjBDRms3Y1RwbkVyLWxKcUdNdDhLWG5xTUw1YUpWVEIyZEUwX1FwNEdaOWZrTDVYb1g1cm9UUEdBNkY3QQ?oc=5",
-    "source": "GameWith",
-    "snippet": "",
-    "ts": "2026-12-21T07:36:00+00:00",
-    "type": "news",
-    "guide": true,
-    "summary": ""
-   },
-   {
-    "id": "a6fcc7c843178622",
-    "title": "【ポケモンチャンピオンズ】カラミンゴの育成論と対策",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE05cU5lcFdacmREUnozUTJLTWlwOUJsNXh5dF9zRDk5dGhuMndYRmZ2Yk5lUzFiamF5cDM0dUhpQ1VsdzdBOWkwYVJUYzhtekZfLXE2cHM3VQ?oc=5",
-    "source": "GameWith",
-    "snippet": "",
-    "ts": "2026-12-21T07:33:02+00:00",
-    "type": "news",
-    "guide": true,
-    "summary": ""
-   },
-   {
-    "id": "07c34c04e849c91e",
-    "title": "【ポケモンチャンピオンズ】レジロックの育成論と対策",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBtc0VFY3l0U1k5LTc4QVlDWUZ3ZHBIQlVSR3FrOGVhSklhbGtTelU0aW1YQWw3dmN3T1Z4ZXNTYng1THNtOENVRTc3V2NPdTFIY29tRm5EVQ?oc=5",
-    "source": "GameWith",
-    "snippet": "",
-    "ts": "2026-12-21T07:29:08+00:00",
-    "type": "news",
-    "guide": true,
-    "summary": ""
-   },
-   {
-    "id": "b0414e4ff7a0c3a9",
-    "title": "【ポケモンチャンピオンズ】メガセグレイブの育成論と対策",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE04YURUYVJEdXZvalFLbmV1MGJ4QU52RDRjYkVMUE5kU1BUbUVUaHdOTGtKZ1ZtSjBaTDlFeEZPQTdkOFp5NDZHSkJWYU9TN0NWckJPNDk5Zw?oc=5",
-    "source": "GameWith",
-    "snippet": "",
-    "ts": "2026-12-21T07:14:29+00:00",
-    "type": "news",
-    "guide": true,
-    "summary": ""
-   },
-   {
-    "id": "e6e7d54f2937df7a",
-    "title": "【ポケモンチャンピオンズ】マンスリーチャレンジシリーズ202612の大会結果と報酬",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE00YjFYUmhvekZMdmQ5ZkxlVWtTMVMwUVV3NlJpSk9hVHJjWmtyRjVXNVJCZzJCLUN2bTRxRXg3Q0ExYnlVQUJ4NlBBLTRCcVdOVmY5TFc0QQ?oc=5",
-    "source": "GameWith",
-    "snippet": "",
-    "ts": "2026-12-21T05:01:52+00:00",
-    "type": "news",
-    "guide": true,
-    "summary": ""
-   },
-   {
-    "id": "3875402ec4b1294a",
-    "title": "【ポケモンチャンピオンズ】大会結果まとめ",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ud2c1ZUxZaC1ONkVGcE5IdVlhTkVlZEJxMWh1eFFRdUFQejgwOXVram9haFVEU21YdFc4Qy1Qd1M5YTVlUm5HSXYxV1doZE1jdHpwS2xwaw?oc=5",
-    "source": "GameWith",
-    "snippet": "",
-    "ts": "2026-12-21T04:37:42+00:00",
-    "type": "news",
-    "guide": true,
-    "summary": ""
-   },
-   {
-    "id": "a0c11fee48931492",
-    "title": "【ポケモンチャンピオンズ】フリージオの育成論と対策",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Sc2NMbGFRaklPZ2N6Mld1UUpvZVlDNGxLeUV1b1FidmZKeTNoR1JySXZoMVFhcWl4dkNNOXFKSmZxVHhJZ3g2bE43aWVKU2dKX1dBMUlNOA?oc=5",
-    "source": "GameWith",
-    "snippet": "",
-    "ts": "2026-12-21T04:32:30+00:00",
-    "type": "news",
-    "guide": true,
-    "summary": ""
-   },
-   {
-    "id": "39e715cf74b56cc3",
-    "title": "【ポケモンチャンピオンズ】ザングースの育成論と対策",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0xWU1QbTJZMjgtek8zQU5BTUtGaEJvLTFxS21xV0xrYkZ4MkVVdm1JWmJBZjhlajVseUxpZDZYemNRSm9qMGdHUmhQM24zTENVUTY3a2hLOA?oc=5",
-    "source": "GameWith",
-    "snippet": "",
-    "ts": "2026-12-21T03:36:07+00:00",
-    "type": "news",
-    "guide": true,
-    "summary": ""
-   },
-   {
-    "id": "906b3398764c9122",
-    "title": "【ポケモンチャンピオンズ】メガヒードランの育成論と対策",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9lMXhzX0ZfN1d5UEU0eFo4S1p2NGRzMHQ0VzMzRXI0Zno3c29LdUpZVHlRMjVqOUpHSnBRblpaQTFONE9hek16RG5mN3VKdGV6X1FOVVlJaw?oc=5",
-    "source": "GameWith",
-    "snippet": "",
-    "ts": "2026-12-21T03:25:26+00:00",
-    "type": "news",
-    "guide": true,
-    "summary": ""
-   },
-   {
-    "id": "1c25828b9ebfe3b6",
-    "title": "【ポケモンチャンピオンズ】メガガブリアスZの育成論と対策・パーティ",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1vNWNnRHFZdkNjMnQtVFJaTE1RU3h4OGZ6MldVdllGNEE1THBuU3JGYTJpTnVVUWtmMjVPTlZ1Y1pXQkV2MFhaeTg5SkdUMm85NEY3a1ozbw?oc=5",
-    "source": "GameWith",
-    "snippet": "",
-    "ts": "2026-12-21T03:18:08+00:00",
-    "type": "news",
-    "guide": true,
-    "summary": ""
-   },
-   {
-    "id": "0cd7e4b1b11b1583",
-    "title": "【ポケモンチャンピオンズ】ダブル最強パーティランキング",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9td0tuUVlUU1hkM3dNQmRKeEpMNFQ1THIzS2cxc2dsY2w1QWt5a09XTDhPTkhiX2FlSWNWcVZrWllfWGlKMFJvSTFMRFh5MkZhWDFSckZHSQ?oc=5",
-    "source": "GameWith",
-    "snippet": "",
-    "ts": "2026-12-21T03:11:03+00:00",
-    "type": "news",
-    "guide": true,
-    "summary": ""
-   },
-   {
-    "id": "3fb8d00048e62d68",
-    "title": "【ポケモンチャンピオンズ】壁構築のおすすめポケモンと対策",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1LaExnVlFmemJXOVBRMGc4VTlWUTBsNXZmSjVVNmdOV293ckd4cFVoMl9LVkRGNlY4YU5XVFJEemFHM0x0ZjlKaURmckVJY3NPdlBrV1FGWQ?oc=5",
-    "source": "GameWith",
-    "snippet": "",
-    "ts": "2026-12-21T03:07:26+00:00",
-    "type": "news",
-    "guide": true,
-    "summary": ""
    }
   ],
   "mainline": [
-   {
-    "id": "4dae72e622ef55b2",
-    "title": "【ポケモンZA】最強ポケモンランキング【ポケモンレジェンズZA】",
-    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1qNmlMZnZOOXJfZ2J0TTAzT0VMUENiVHljcGc1ZllmRTVSQ2NkMUUyTFNzaWFzMWNCbkJOazIwVm13NWg0UHVpN2lfaG1DQQ?oc=5",
-    "source": "GameWith",
-    "snippet": "",
-    "ts": "2026-12-20T13:43:10+00:00",
-    "type": "news",
-    "guide": true,
-    "summary": ""
-   },
    {
     "id": "891f5f89ec1de01d",
     "title": "【ポケモンZA】異次元ミアレの攻略と行き方【ポケモンレジェンズZA】",
@@ -1330,17 +1341,6 @@
     "ts": "2026-12-18T12:47:00+00:00",
     "type": "news",
     "guide": false,
-    "summary": ""
-   },
-   {
-    "id": "c32adea9aa1051fe",
-    "title": "【ポケモンZA】ガブリアスの進化とおすすめ技・性格【ポケモンレジェンズZA】",
-    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5MeXdyMDFWd1FBQklza0FoZlNoblk0UUVFanpyME04OVlfMmdRNGhmZzhkOWc3Z1VLNk1UaUViLUtpeHVQZzRlTjJNVU8zUQ?oc=5",
-    "source": "GameWith",
-    "snippet": "",
-    "ts": "2026-12-18T09:37:23+00:00",
-    "type": "news",
-    "guide": true,
     "summary": ""
    },
    {
@@ -1614,6 +1614,28 @@
     "source": "GameWith",
     "snippet": "",
     "ts": "2026-12-15T01:58:49+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
+    "id": "0330d5c714e6db2e",
+    "title": "【ポケモンZA】とびきりおいしいドーナツ！の攻略・サイドミッション120【ポケモンレジェンズZA】",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5OWHhYaExYY1plUkotNS0wWHowLWJpeFRxQ05pY2RUQXNUSVZ5OWhlUVJDUTQ4ak1SeEVHLVVFOHBTZ2ZVWDJqRUN4OERhQQ?oc=5",
+    "source": "GameWith",
+    "snippet": "",
+    "ts": "2026-12-15T01:58:49+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
+    "id": "f2efa0688ab306d8",
+    "title": "【ポケモンZA】空の兄妹の攻略・サイドミッション189【ポケモンレジェンズZA】",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ydkxMcjF1VFNsVVlfLXphSmd1dGdXdU1yNmlTTk5HeGFZNmRyMTZqOFlaY2piNF9faHZPZkE2cVFwR3hJc29WdGNiSVdRZw?oc=5",
+    "source": "GameWith",
+    "snippet": "",
+    "ts": "2026-12-15T01:58:12+00:00",
     "type": "news",
     "guide": true,
     "summary": ""
