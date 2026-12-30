@@ -1,7 +1,29 @@
 {
- "generated_at": "2026-12-29T23:16:21.125180+00:00",
+ "generated_at": "2026-12-30T05:38:09.889134+00:00",
  "categories": {
   "pokecen": [
+   {
+    "id": "226c5563e89c22cd",
+    "title": "【ポケカ】ハドウシーカーの予約・抽選情報まとめ【11/26更新】 | スニーカーダンク",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBCb3A0WnB6T1FOZnZLeTZJR2hQSlIzcXlCLWYxT0NzQlZSbHpvVWFiTl9qM0laRE1hM0VWb2hCRUc1eVdaT0ZKWW0walI?oc=5",
+    "source": "SNKRDUNK",
+    "snippet": "",
+    "ts": "2026-12-30T02:20:30+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
+    "id": "82de70e453bd29f6",
+    "title": "【ポケカ】30th CELEBRATIONの再販はいつ？再販入荷情報まとめ【12/29更新】",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1SWnFNcTVjUjg5WmlqZ29zcTVDZWNVa2dRTzZJRlh0NFFjN0U2RWFkVi1WV2pGSFIwV2ZqUkFzUE95Y19udnViaW1kNV8?oc=5",
+    "source": "SNKRDUNK",
+    "snippet": "",
+    "ts": "2026-12-30T01:46:08+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
    {
     "id": "ac66eaff0e985da5",
     "title": "【ポケカ】スターターセットex「イーブイex」「ゾロア&ゾロアークex」「ニャオハ&マスカーニャex」の予約・抽選情報まとめ【7/23更新】",
@@ -14,34 +36,12 @@
     "summary": ""
    },
    {
-    "id": "82de70e453bd29f6",
-    "title": "【ポケカ】30th CELEBRATIONの再販はいつ？再販入荷情報まとめ【12/29更新】",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1SWnFNcTVjUjg5WmlqZ29zcTVDZWNVa2dRTzZJRlh0NFFjN0U2RWFkVi1WV2pGSFIwV2ZqUkFzUE95Y19udnViaW1kNV8?oc=5",
-    "source": "SNKRDUNK",
-    "snippet": "",
-    "ts": "2026-12-29T17:00:04+00:00",
-    "type": "news",
-    "guide": true,
-    "summary": ""
-   },
-   {
-    "id": "015d38ec380eddb1",
-    "title": "【ポケカ】30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキーの収録カード・再販抽選情報まとめ",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5hMW53cGE2X2J5UDNaLWRXTkIwaGV0UzZNaC1wYUVSZVNtTWZqenpFMWUyYUpuZDZsZFlkXzFNOXpnMnd3VXB2RElJQU0?oc=5",
-    "source": "SNKRDUNK",
-    "snippet": "",
-    "ts": "2026-12-29T14:53:47+00:00",
-    "type": "news",
-    "guide": true,
-    "summary": ""
-   },
-   {
-    "id": "5981d351475ff6e5",
-    "title": "【12月28日更新】ポケモンカード抽選情報まとめ2026｜最新の予約・再販・倍率・当選の注意点まとめ",
+    "id": "8b550eef7ec1b433",
+    "title": "【12月29日更新】ポケモンカード抽選情報まとめ2026｜最新の予約・再販・倍率・当選の注意点まとめ",
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPczI1RFc2bFRpVVBZMkNEal9oRnZGY3FxTVgwNmZ2QzhVRHcyMjlnS2RCdEMzU2RfSkQ4cm5NTTNlN1JVYkVpU21SNl9uQUFhUzhPSTh0Z1RUdXQ5UWxDWmtkMUZUeF9QZDNjNnpKOVVSWkRaa0VObkJRR0lVQzJxTTEtb3dIWTd4Q1ROUGFBVEVRNUNHZ29GVWpubHVHZXZoYWhVMElCRFhldHROWGRkQlpUa2JCZlhhV0E?oc=5",
     "source": "Goal.com",
     "snippet": "",
-    "ts": "2026-12-28T10:11:38+00:00",
+    "ts": "2026-12-29T07:41:38+00:00",
     "type": "news",
     "guide": false,
     "summary": ""
@@ -53,61 +53,6 @@
     "source": "オリコンニュース",
     "snippet": "",
     "ts": "2026-12-27T12:14:49+00:00",
-    "type": "news",
-    "guide": false,
-    "summary": ""
-   },
-   {
-    "id": "2e61bd75b85bd893",
-    "title": "『ポケモンセンター』デデンネとバチュルの日常を描いたグッズ新登場 大量に発表",
-    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQb1NRWjNBbDZjaUNfQ1lWeW14MlZITS16Z3dTNDdJU1cwMlJNNzZzSFBFcFlmYUo1VVdGTG5xb1VnQ0hILUtNZ0VSdnV4bG9xLUtyZDBfdHB4RjY3Mk1MM0ZPWlloelZwbVlFVG9XUU1PdldsX1NGcGxneEVwOHd6Y1VRc0JGRWFRWkE?oc=5",
-    "source": "山陽新聞",
-    "snippet": "",
-    "ts": "2026-12-26T19:06:30+00:00",
-    "type": "news",
-    "guide": false,
-    "summary": ""
-   },
-   {
-    "id": "27006ad981968aca",
-    "title": "【公式】fragment×ポケモンセンター「POKÉMON YARN SHOP​」",
-    "link": "https://www.youtube.com/watch?v=xvCVrlNYJ6I",
-    "source": "ポケモン公式YouTube",
-    "snippet": "藤原ヒロシさん率いる「fragment」とポケモンセンターがコラボした「POKÉMON YARN SHOP」のコンセプトムービーが公開！\n\n1月16日（土）から、“Yarn＝毛糸“をテーマに、さまざまなグッズが登場予定だよ。\n\n続報は、ポケモンセンターオンラインの特設ページをチェックしてね。\nhttps://www.pokemoncenter-online.com/lineup/Pokemon_Yarn_Shop_Fragment_main.html\n\n#fragment #ポケモンセンター\n\n-----\nチャンネル登録はこちら\nhttp://www.youtube.com/user/Poke",
-    "ts": "2026-12-25T09:00:07+00:00",
-    "type": "video",
-    "guide": false,
-    "summary": ""
-   },
-   {
-    "id": "066a0d56b34b85b5",
-    "title": "ポケモンセンターの「ふわふわ抱きぬいぐるみ」に、ロコン・ヒノアラシ・メラルバが27年1月9日登場！",
-    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1qbHZKLU05STF5WU9DQTRNYXpSM2VRZmhaa3pnSzZMN3c3SXkybmRFV0lUVzE3S011VXN2T2hGMkpFMXdWV1pVcXFwVkRxNkQ5X1E?oc=5",
-    "source": "Nintendo DREAM WEB",
-    "snippet": "",
-    "ts": "2026-12-25T08:02:41+00:00",
-    "type": "news",
-    "guide": false,
-    "summary": ""
-   },
-   {
-    "id": "ab49bcef37667743",
-    "title": "「ふわふわ抱きぬいぐるみ」シリーズに、ロコン・ヒノアラシ・メラルバが仲間入り！｜ポケットモンスターオフィシャルサイト",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5aT29Fd2VMYnFucVJTeWR5T2pqX3htWEYyR2dyaFZ2RGprV0tJekh1NjV5ZEZPYms0cHFmT3RwbkxaV0VuZGxjUWhHMURqV2tsWjdjZldaWV9kZGQ4UDFxVWxjbEVyQlU?oc=5",
-    "source": "ポケットモンスターオフィシャルサイト",
-    "snippet": "",
-    "ts": "2026-12-25T05:06:48+00:00",
-    "type": "news",
-    "guide": false,
-    "summary": ""
-   },
-   {
-    "id": "c76b07ab755bd213",
-    "title": "ポケモンたちがすやすや眠る♪ ポケモンセンター30周年「ねむる」グッズ全6アイテムが9月5日発売",
-    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yUjM5NHNvQWF3X0hYajQzakVpZWlab3h2UkFQdEQwOTh1MkE4VHFIQmZqWTlMR2hBd1o0LWZrZDh6NlZBanNyOXVxVVZLZnhBVDN4TnFvdTNHdw?oc=5",
-    "source": "にじめん",
-    "snippet": "",
-    "ts": "2026-12-24T01:13:54+00:00",
     "type": "news",
     "guide": false,
     "summary": ""
@@ -148,12 +93,34 @@
   ],
   "pokeca": [
    {
+    "id": "226c5563e89c22cd",
+    "title": "【ポケカ】ハドウシーカーの予約・抽選情報まとめ【11/26更新】 | スニーカーダンク",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBCb3A0WnB6T1FOZnZLeTZJR2hQSlIzcXlCLWYxT0NzQlZSbHpvVWFiTl9qM0laRE1hM0VWb2hCRUc1eVdaT0ZKWW0walI?oc=5",
+    "source": "SNKRDUNK",
+    "snippet": "",
+    "ts": "2026-12-30T02:20:30+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
     "id": "d3c16ae345536a35",
     "title": "【ポケカ】ハドウシーカーの再販はいつ？再販入荷情報まとめ【12/29更新】",
     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5kT3d4R2hXVFo1UkxyWW8xQWYwOFBNbTVmNE5vb0FMakdQM0hELXZWbVlNVXJWRWlTRTlrUTZqd1ZtYW9QLTNlMEdyRmo?oc=5",
     "source": "SNKRDUNK",
     "snippet": "",
-    "ts": "2026-12-29T18:29:45+00:00",
+    "ts": "2026-12-30T00:37:55+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
+    "id": "201254bf3f7e3b03",
+    "title": "【ポケカ】ハドウシーカーの当たりランキング/買取相場/カードリスト/封入率/予約抽選/値段まとめ",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1wOU1YellPR0t6em5jMVp6TVZzaEFyZVRHaGFxZ3hvVTFoZDRkVkI3LWpoUWtFdDJHeHVSZFdlNkZmTng2ZG83d2ZfT28?oc=5",
+    "source": "SNKRDUNK",
+    "snippet": "",
+    "ts": "2026-12-29T20:25:13+00:00",
     "type": "news",
     "guide": true,
     "summary": ""
@@ -170,46 +137,13 @@
     "summary": ""
    },
    {
-    "id": "015d38ec380eddb1",
-    "title": "【ポケカ】30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキーの収録カード・再販抽選情報まとめ",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5hMW53cGE2X2J5UDNaLWRXTkIwaGV0UzZNaC1wYUVSZVNtTWZqenpFMWUyYUpuZDZsZFlkXzFNOXpnMnd3VXB2RElJQU0?oc=5",
-    "source": "SNKRDUNK",
-    "snippet": "",
-    "ts": "2026-12-29T16:26:02+00:00",
-    "type": "news",
-    "guide": true,
-    "summary": ""
-   },
-   {
-    "id": "e036cb35022a9189",
-    "title": "CL優勝のササキヒロム選手に学ぶドラパルトex講座【ポケカ/ハドウシーカー】",
-    "link": "https://www.youtube.com/watch?v=0LmqRczQwF4",
-    "source": "ポケモンカードチャンネル",
-    "snippet": "「CL2027 千葉」で優勝したササキ ヒロム選手がドラパルトexの授業を開講📖\nドラパルトexの核心は「メイのはげまし」にあり！？ハイレベルな授業を見逃すな👀\n\n\n＜ポケモンカードゲームの最新情報や対戦動画などをUPします！＞\nチャンネル登録よろしくね☆ミ\nhttps://www.youtube.com/@PokecaCH\n\n▼この動画の関連動画はコチラ！\nhttps://youtu.be/qi2VkEAVidM\n\n\n☆ポケカを始めてみたい方はこの動画でルールを覚えよう！☆\nhttps://youtu.be/3Ixc4sKaABA\n★「ポケポケとポケカの違い」まとめ★\nhttps://you",
-    "ts": "2026-12-29T10:00:26+00:00",
-    "type": "video",
-    "guide": false,
-    "summary": ""
-   },
-   {
-    "id": "5981d351475ff6e5",
-    "title": "【12月28日更新】ポケモンカード抽選情報まとめ2026｜最新の予約・再販・倍率・当選の注意点まとめ",
+    "id": "8b550eef7ec1b433",
+    "title": "【12月29日更新】ポケモンカード抽選情報まとめ2026｜最新の予約・再販・倍率・当選の注意点まとめ",
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPczI1RFc2bFRpVVBZMkNEal9oRnZGY3FxTVgwNmZ2QzhVRHcyMjlnS2RCdEMzU2RfSkQ4cm5NTTNlN1JVYkVpU21SNl9uQUFhUzhPSTh0Z1RUdXQ5UWxDWmtkMUZUeF9QZDNjNnpKOVVSWkRaa0VObkJRR0lVQzJxTTEtb3dIWTd4Q1ROUGFBVEVRNUNHZ29GVWpubHVHZXZoYWhVMElCRFhldHROWGRkQlpUa2JCZlhhV0E?oc=5",
     "source": "Goal.com",
     "snippet": "",
-    "ts": "2026-12-28T10:11:38+00:00",
+    "ts": "2026-12-29T07:41:38+00:00",
     "type": "news",
-    "guide": false,
-    "summary": ""
-   },
-   {
-    "id": "3dc48e16e94d5bf3",
-    "title": "【2026年振り返り】これ、何の動画？クイズ【ポケモンカード】",
-    "link": "https://www.youtube.com/watch?v=mZ0dr83kQiU",
-    "source": "ポケモンカードチャンネル",
-    "snippet": "2026年も残りあとわずか！\n今年投稿した印象深い動画を振り返ります…！\n気になった動画は👇からまたチェックしてみてね✨\n\n▼この動画で紹介している動画はこちら！\nhttps://youtu.be/lLGEbUpI31c\nhttps://youtu.be/rbx20_AT7p0\nhttps://youtu.be/7zm8heTPEAA\nhttps://youtu.be/5jVe3c6QTzc\nhttps://youtu.be/nArOQu2CboU\nhttps://youtu.be/6oJs6KQ8mQ4\nhttps://youtu.be/pBtIwm3D1KA\nhttps://youtu.b",
-    "ts": "2026-12-28T10:00:33+00:00",
-    "type": "video",
     "guide": false,
     "summary": ""
    },
@@ -247,17 +181,6 @@
     "summary": ""
    },
    {
-    "id": "7ec022359a02c65a",
-    "title": "【熟練プレイヤーと対戦】ヨネダタクヤ選手が選んだ過去シリーズデッキでバトル【ポケモンWCS2006環境】",
-    "link": "https://www.youtube.com/watch?v=f_i9QjBmeR0",
-    "source": "ポケモンカードチャンネル",
-    "snippet": "引き続きヨネダタクヤ選手にゲストにお越しいただき、20年前の「ポケモンWCS2006」環境のデッキで対戦！\n当時プレイしていた方も、していなかった方も、楽しめるバトルになっています…！\n\n＜ポケモンカードゲームの最新情報や対戦動画などをUPします！＞\nチャンネル登録よろしくね☆ミ\nhttps://www.youtube.com/@PokecaCH\n\n▼この動画の関連動画はコチラ！\nhttps://youtu.be/Z8AEC7LuAik\n\n\n☆ポケカを始めてみたい方はこの動画でルールを覚えよう！☆\nhttps://youtu.be/3Ixc4sKaABA\n★「ポケポケとポケカの違い」まとめ★\n",
-    "ts": "2026-12-27T10:00:32+00:00",
-    "type": "video",
-    "guide": false,
-    "summary": ""
-   },
-   {
     "id": "fc383b7b2c25f3b3",
     "title": "懐かしさあふれる！1996年発売のポケモンキッズが復刻販売、「ピカチュウ」「リザードン」など全11種",
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLUlhCcGRvZXd6MTJvTDRhRkNjbENYNnU2TWhrdkY0NE5TdEM1U1hnWnZwaGhrcGs0OVFiWkQzWFZIRU9uR2J5Y2s3cllGRFZTLTQxZ3kyQmxhcE1PMXVYTmtTaTVFdFVXRlE?oc=5",
@@ -269,13 +192,13 @@
     "summary": ""
    },
    {
-    "id": "221acf2f5f78d3e7",
-    "title": "ななぷるサンタからプレゼントがもらえる対戦♪【特殊ルール対戦/ポケカ/ななっぷる】",
-    "link": "https://www.youtube.com/watch?v=PJtD85jYhZw",
-    "source": "ポケモンカードチャンネル",
-    "snippet": "みんなは2026年、良い子にしてたかな？\n今年良い子にしてたライくんとよぴくんには、ななぷるサンタとクチートなかいからプレゼントがあるみたい🎁\n\n＜ポケモンカードゲームの最新情報や対戦動画などをUPします！＞\nチャンネル登録よろしくね☆ミ\nhttps://www.youtube.com/@PokecaCH\n\n▼この動画の関連動画はコチラ！\nhttps://youtu.be/N1OD0afNKkM\n\n\n☆ポケカを始めてみたい方はこの動画でルールを覚えよう！☆\nhttps://youtu.be/3Ixc4sKaABA\n★「ポケポケとポケカの違い」まとめ★\nhttps://youtu.be/dRqI",
-    "ts": "2026-12-26T10:00:35+00:00",
-    "type": "video",
+    "id": "39dd06525cf7d5a5",
+    "title": "「30th CELEBRATION」の再販・追加抽選・在庫情報",
+    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5DOS1VY24tQjExYmlSRU13UDNDOEZBZW5waVVZZmszbnN1em5lUlJsYm1IcVRHV2JzQUk4?oc=5",
+    "source": "Howl.link",
+    "snippet": "",
+    "ts": "2026-12-26T09:19:00+00:00",
+    "type": "news",
     "guide": false,
     "summary": ""
    },
@@ -313,17 +236,6 @@
     "summary": ""
    },
    {
-    "id": "d5bb467942081da2",
-    "title": "【メリクリ】後２で「ムニキスゼロ」決めたら、負けるはずない説【ハドウシーカー/クチート竹内のポケカ研究所/メガジガルデex】",
-    "link": "https://www.youtube.com/watch?v=wd7CdqiXXK8",
-    "source": "ポケモンカードチャンネル",
-    "snippet": "クリスマスが近いということで、デリバードを入れたデッキを研究！\n最速「ムニキスゼロ」は決まるのか…！？\n\n＜ポケモンカードゲームの最新情報や対戦動画などをUPします！＞\nチャンネル登録よろしくね☆ミ\nhttps://www.youtube.com/@PokecaCH\n\n▼この動画の関連動画はコチラ！\nhttps://youtu.be/KHNKsNJYP2U\n\n\n☆ポケカを始めてみたい方はこの動画でルールを覚えよう！☆\nhttps://youtu.be/3Ixc4sKaABA\n★「ポケポケとポケカの違い」まとめ★\nhttps://youtu.be/dRqILG_KHtA\n\n\n▼チャンネルメンバー",
-    "ts": "2026-12-23T10:00:18+00:00",
-    "type": "video",
-    "guide": false,
-    "summary": ""
-   },
-   {
     "id": "b8290b8164953428",
     "title": "【ポケカ】ストームエメラルダの再販はいつ？再販入荷情報まとめ【12/23更新】 | スニーカーダンク",
     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5IU3RDRThKZ1hOVWF6WGExMDNTZHJTQ3pMVHdGSnBPUzFzVHpvZGszZ0N6aUJFaW1JeW1Lbmw4emhhXzhFdzRBa2hXTGY?oc=5",
@@ -346,28 +258,6 @@
     "summary": ""
    },
    {
-    "id": "5b97f4bf808a52fa",
-    "title": "【混沌】何が入っているか分からない闇鍋ポケカバトル！【ポケカ対戦/ハドウシーカー】",
-    "link": "https://www.youtube.com/watch?v=N1OD0afNKkM",
-    "source": "ポケモンカードチャンネル",
-    "snippet": "冬と言えば鍋！\n最後まで自分のデッキが分からない闇鍋ポケカで対戦！\n\n\n＜ポケモンカードゲームの最新情報や対戦動画などをUPします！＞\nチャンネル登録よろしくね☆ミ\nhttps://www.youtube.com/@PokecaCH\n\n▼この動画の関連動画はコチラ！\nhttps://youtu.be/PLyskJ0RN-4\n\n\n☆ポケカを始めてみたい方はこの動画でルールを覚えよう！☆\nhttps://youtu.be/3Ixc4sKaABA\n★「ポケポケとポケカの違い」まとめ★\nhttps://youtu.be/dRqILG_KHtA\n\n\n▼チャンネルメンバーのSNSアカウントはコチラ！\nライ",
-    "ts": "2026-12-21T10:00:30+00:00",
-    "type": "video",
-    "guide": false,
-    "summary": ""
-   },
-   {
-    "id": "1907367e93f1ad48",
-    "title": "【ポケカの歴史】最初期「ポケットモンスターカードゲーム」の強かったデッキをヨネダタクヤ選手に教わろう【ポケモンカード】",
-    "link": "https://www.youtube.com/watch?v=Z8AEC7LuAik",
-    "source": "ポケモンカードチャンネル",
-    "snippet": "ヨネダ タクヤ選手にお越しいただき、最初期の大会環境を教わってみた！\n貴重なお話、ありがとうございました！\n次週は懐かしいデッキを使った対戦も…！\n\n＜ポケモンカードゲームの最新情報や対戦動画などをUPします！＞\nチャンネル登録よろしくね☆ミ\nhttps://www.youtube.com/@PokecaCH\n\n▼この動画の関連動画はコチラ！\nhttps://youtu.be/nUN4q7JpqmE\n\n\n☆ポケカを始めてみたい方はこの動画でルールを覚えよう！☆\nhttps://youtu.be/3Ixc4sKaABA\n★「ポケポケとポケカの違い」まとめ★\nhttps://youtu.be/dR",
-    "ts": "2026-12-20T10:00:09+00:00",
-    "type": "video",
-    "guide": false,
-    "summary": ""
-   },
-   {
     "id": "aee48acbe1b6d3ea",
     "title": "【ポケカ】ストームエメラルダの当たりランキングTOP20/買取相場/封入率/レア別相場/値段まとめ | スニーカーダンク",
     "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5sUWhxTXl5Z1ZsS3UxSlhPcnd3NzlScGpRYmpVdmpXMThkdFM1Y294QmNKY2p5VmwtNnF1T0pGVUl2SWJDemxMUUY3ams?oc=5",
@@ -379,32 +269,21 @@
     "summary": ""
    },
    {
-    "id": "aa58b43e016cf0f2",
-    "title": "【寸劇】なな（5歳）、やっぱりお兄ちゃんたちとポケカがしたい！【ポケモンカード/ななっぷる】",
-    "link": "https://www.youtube.com/watch?v=gEpJsxCvrIY",
-    "source": "ポケモンカードチャンネル",
-    "snippet": "なな（5歳）は、たけお兄ちゃんとよぴくんとポケカで楽しく遊べるかな？\n\n\n＜ポケモンカードゲームの最新情報や対戦動画などをUPします！＞\nチャンネル登録よろしくね☆ミ\nhttps://www.youtube.com/@PokecaCH\n\n▼この動画の関連動画はコチラ！\nhttps://youtu.be/UoxSSSbYLvk\n\n\n☆ポケカを始めてみたい方はこの動画でルールを覚えよう！☆\nhttps://youtu.be/3Ixc4sKaABA\n★「ポケポケとポケカの違い」まとめ★\nhttps://youtu.be/dRqILG_KHtA\n\n\n▼チャンネルメンバーのSNSアカウントはコチラ！\nラ",
-    "ts": "2026-12-19T10:00:27+00:00",
-    "type": "video",
-    "guide": false,
-    "summary": ""
-   },
-   {
-    "id": "6e814be549e5ef7c",
-    "title": "【公式】ポケモンカードゲーム AI Battle Challenge頂上決戦",
-    "link": "https://www.youtube.com/watch?v=LDFkMyIntV8",
-    "source": "ポケモン公式YouTube",
-    "snippet": "12月18日（金）にプレミア公開した「ポケモンカードゲーム AI Battle Challenge頂上決戦」のアーカイブだよ！\n\nポケモンカードゲームのプレイを競う、AIエージェントの開発コンテスト「ポケモンカードゲーム AI Battle Challenge（ポケカABC）」。\n第一ラウンドに参加した6,807チームの中から勝ち上がった上位8チームのAIが、決勝トーナメントで頂点を競ったよ。\n\n※番組内の対戦は、AI同士の対戦を見やすくするために、AIが選んだ行動を、人間が代理で実際のカードを使ってプレイしています。\n\n0:00 オープニング\n3:13 出演者紹介・大会ルール\n5:44 準々",
-    "ts": "2026-12-18T11:00:11+00:00",
-    "type": "video",
-    "guide": false,
-    "summary": ""
-   },
-   {
     "id": "5469472cc72427c8",
     "title": "【買取ホムラ調べ】新弾BOXの買取価格、発売1週間で最大47.6%変動 ― ワンピース「神の支配」・ポケカ「ハドウシーカー」など8弾を比較",
     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvM1lDbFFLYzhMWjBMVkJISWZlR2VQMHVYYU5MVmlUa25YYjlkZ0dza2V3cE85TXJ0MGcyR2pNLW9nXzVxMFFoUW5TanFWSy1qeVZZbGx4MVJCWkdDbzgxaW9ZN1pLNjN0UTNB?oc=5",
     "source": "PR TIMES",
+    "snippet": "",
+    "ts": "2026-12-17T08:00:00+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
+    "id": "80c0be9cc5c68d45",
+    "title": "【ポケカ】FUTURISTIC BOXの買取・相場価格と値段推移｜30th CELEBRATION",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5FZm9HUWVMRGJhZkY1Wl9ycmZfMDlzU2MzQ0ZySUd4WWlZMm0wb3EwbDNSdC1aekhmdlowRTZiVXVqT28za3lWbmZjSVI?oc=5",
+    "source": "SNKRDUNK",
     "snippet": "",
     "ts": "2026-12-17T08:00:00+00:00",
     "type": "news",
@@ -432,31 +311,31 @@
     "type": "news",
     "guide": false,
     "summary": ""
-   },
-   {
-    "id": "80c0be9cc5c68d45",
-    "title": "【ポケカ】FUTURISTIC BOXの買取・相場価格と値段推移｜30th CELEBRATION",
-    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5FZm9HUWVMRGJhZkY1Wl9ycmZfMDlzU2MzQ0ZySUd4WWlZMm0wb3EwbDNSdC1aekhmdlowRTZiVXVqT28za3lWbmZjSVI?oc=5",
-    "source": "SNKRDUNK",
-    "snippet": "",
-    "ts": "2026-12-17T08:00:00+00:00",
-    "type": "news",
-    "guide": true,
-    "summary": ""
-   },
-   {
-    "id": "c01448185e455611",
-    "title": "【無敵！？】サイドをとらせないキュウコンデッキで持久戦に持ち込もう！【ハドウシーカー/ポケカ対戦/クチート竹内のポケカ研究所】",
-    "link": "https://www.youtube.com/watch?v=KHNKsNJYP2U",
-    "source": "ポケモンカードチャンネル",
-    "snippet": "拡張パック「ハドウシーカー」収録のキュウコンデッキを研究！\nクチート竹内は手札を調整しきって、”無敵”になれるのか…？\n\n＜ポケモンカードゲームの最新情報や対戦動画などをUPします！＞\nチャンネル登録よろしくね☆ミ\nhttps://www.youtube.com/@PokecaCH\n\n▼この動画の関連動画はコチラ！\nhttps://youtu.be/_sdSj1Xo1o8\n\n\n☆ポケカを始めてみたい方はこの動画でルールを覚えよう！☆\nhttps://youtu.be/3Ixc4sKaABA\n★「ポケポケとポケカの違い」まとめ★\nhttps://youtu.be/dRqILG_KHtA\n\n\n▼チ",
-    "ts": "2026-12-16T10:00:23+00:00",
-    "type": "video",
-    "guide": false,
-    "summary": ""
    }
   ],
   "sleep": [
+   {
+    "id": "9b2013cb87e6ff36",
+    "title": "大晦日は夜ふかし、三が日は寝正月… ポケモンスリープが明かした年末年始の睡眠事情",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JR0x0bGRFQjllUERHUFhGc203Skx0MlgxN3ItTlZwaFdqcTZfcVRLeU04TkdOTm13VVp5eWdzc2ltcGVMaTUtRmc3Y3B5aG9ITXE4bzFKbWRSbGc1NXZJ?oc=5",
+    "source": "AdverTimes.（アドタイ） by 宣伝会議",
+    "snippet": "",
+    "ts": "2026-12-30T01:05:41+00:00",
+    "type": "news",
+    "guide": false,
+    "summary": ""
+   },
+   {
+    "id": "e2cb8d0b48fd5dd5",
+    "title": "『ポケモンスリープ』調査、三が日は“最も長く眠る3日間” 社会的時差ぼけに注意",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zYlhaLWFGQzVlSnFtRUh3Y2Q5bDRHbHlrU2s3bFZRcjJSOHJqR1AyU3BmeTR6QUNlNTYyc1hnY1BWQnV1dXFrLVZkZ3liUy1VQzVOa0ROVnNFS3E5VEgtV0lPSmVPallkVzh6dA?oc=5",
+    "source": "福井新聞社",
+    "snippet": "",
+    "ts": "2026-12-29T21:46:06+00:00",
+    "type": "news",
+    "guide": false,
+    "summary": ""
+   },
    {
     "id": "d284464656a533ff",
     "title": "画像ページ (8/8) 【ポケスリ】『ポケモンスリープ』年末年始の睡眠データが公開。大晦日は3年連続で“1年で最も遅い就寝”、三が日は“1年で最も長く眠る3日間”に",
@@ -469,35 +348,13 @@
     "summary": ""
    },
    {
-    "id": "b04bbfa5ff51626f",
-    "title": "【公式】「睡眠リズム注意報」発表!!｜『Pokémon Sleep』",
-    "link": "https://www.youtube.com/shorts/fTCTtumE2IY",
-    "source": "ポケモン公式YouTube",
-    "snippet": "大晦日は1年で最も夜ふかしする日。\n調査から、年末年始は睡眠リズムが乱れやすいことが判明したよ！\n\nカビゴンもなんだか眠たそうなようす……。\nお正月もいい睡眠リズムをつかまえよう！\n\n#ポケモンスリープ #PokémonSleep #ポケモン #ポケットモンスター #睡眠リズム\n\n©Pokémon/Nintendo/Creatures/GAME FREAK\nポケットモンスター・ポケモン・Pokémonは任天堂・クリーチャーズ・ゲームフリークの商標です。",
-    "ts": "2026-12-28T03:00:21+00:00",
-    "type": "video",
-    "guide": false,
-    "summary": ""
-   },
-   {
     "id": "8c8df351f3d4bdbb",
     "title": "ポケモンアプリで睡眠分析 要注意タイプ、ＡＩ解明 仕事の効率との関係探る",
-    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9tTHhkaldINHJpLWdFR1ZweUlxQ2NVYVBjNUZzcEFkckF4bzBhQXlUM2lHMXlfeTRUWktLbm9icEpYazNwN3RhcU5pM2lhN1BuWUR6amZXYk5kaHVMNWh3Smo0WW9HNFU?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE00YlhVVFppbFIwdVI5MWdCNTFwNDktTG5EWmxiSVVxX2htOXowLVp0aUpzMERjejJNYzFOdVIzRWlGdUhKR0ZPUXJwcy1TY0JSSWc?oc=5",
     "source": "山陽新聞",
     "snippet": "",
-    "ts": "2026-12-24T08:00:00+00:00",
+    "ts": "2026-12-27T08:00:00+00:00",
     "type": "news",
-    "guide": false,
-    "summary": ""
-   },
-   {
-    "id": "4b430b0f9192d2ab",
-    "title": "【公式】『Pokémon Sleep』にユキハミ・リオル（ホリデー）が登場！",
-    "link": "https://www.youtube.com/watch?v=cRHyou_01KU",
-    "source": "ポケモン公式YouTube",
-    "snippet": "『Pokémon Sleep』では「ホリデー2026：ダブルゆめのかけらリサーチ」キャンペーンが開催中！\nユキハミ・リオル（ホリデー）のすがたも新たに見つかったみたいだよ。\nどんな寝顔を見せてくれるのか、お楽しみに！\n\n『Pokémon Sleep（ポケモンスリープ）』はスマートフォンで好評配信中！\nhttps://app.adjust.com/1nrzhge0\n\n『Pokémon Sleep』公式サイト：https://www.pokemonsleep.net\n\n『Pokémon Sleep』公式X：https://x.com/PokemonSleepApp\n\n#ユキハミ #リオル #ホリデ",
-    "ts": "2026-12-21T10:00:13+00:00",
-    "type": "video",
     "guide": false,
     "summary": ""
    },
@@ -533,31 +390,64 @@
     "type": "news",
     "guide": false,
     "summary": ""
-   },
-   {
-    "id": "c418d39eac6ab8a6",
-    "title": "【キャンペーン】「ニューイヤー2027」",
-    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1XLUhwX041Tmg5UEpfbGlLWW0tMG9wUG9KN0dPbVhWUlRrVC1DRVF1MmF4UURjeEcxbHpiTnJlWExXa1pvS0FBOFZtbHp6MmhXcGFBdUN0d2VhS1lnTkNqMTVGcVRyemtCNkp5OFU2Z2l4TFZSWW9NZkFRYw?oc=5",
-    "source": "ポケモンスリープ 公式サイト",
-    "snippet": "",
-    "ts": "2026-12-16T03:02:18+00:00",
-    "type": "news",
-    "guide": false,
-    "summary": ""
-   },
-   {
-    "id": "e2cb8d0b48fd5dd5",
-    "title": "『ポケモンスリープ』調査、三が日は“最も長く眠る3日間” 社会的時差ぼけに注意",
-    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41ZFdRWW9WRFpESHpEbGh2a1d3SVdvQzdxaW80NG43S2p3WmJvcVRfODVDaEhKTm95YVdTME1sSkx3R0lZNDJLVEQwTUI2MlNiWnh5RzBn?oc=5",
-    "source": "佐賀新聞",
-    "snippet": "",
-    "ts": "2026-12-16T03:00:00+00:00",
-    "type": "news",
-    "guide": false,
-    "summary": ""
    }
   ],
   "pokopia": [
+   {
+    "id": "4f4cb0d28af79b2f",
+    "title": "ぽこ あ ポケモンでは、バトルで目立たないポケモンが性格と役割を得て愛着の対象になっている",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VdWpZNlg1Z3ppV3I4ZlR6YWJwRnc2dl9zbEJzd3B5WURUM0ZTRFlYVVg2ZGZxcXRoNFJEUUdJZV9PY0pQbDVWUTJRWUFzX1cwTFpyMnlmeWs3RmhRbTlZ?oc=5",
+    "source": "DAMONGE",
+    "snippet": "",
+    "ts": "2026-12-30T04:29:00+00:00",
+    "type": "news",
+    "guide": false,
+    "summary": ""
+   },
+   {
+    "id": "38f639f228857e38",
+    "title": "2026年の任天堂振り返り―正念場の新ハード2年目。完全新作はやや力不足だが、弾数の充実した1年（Game Spark）",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwLUN4QzNvN3JxRXRfQkR4OTRnYnMtdnpoeFBMUUZzdVlLekdRM1hKdFdMcXZHZVlBNEsyazRGdkZzcmZ3ajJua2ZDaHhEeTFMT1JZR0xSLUhPemVSVG1OcUlPRWVtSXFUaWxMSEdYbFNaUXpES3Y3YWMydWt0T28?oc=5",
+    "source": "Yahoo!ニュース",
+    "snippet": "",
+    "ts": "2026-12-30T03:00:03+00:00",
+    "type": "news",
+    "guide": false,
+    "summary": ""
+   },
+   {
+    "id": "e0614446bb7c9864",
+    "title": "【GOTY 2026】今年の顔は『GTA6』と『ぽこ あ ポケモン』！主要アワードと検索ランキングの結果まとめ",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVbWFoZDJMWEpacDh6VnlFYWRyM0xKZ0ZOTmZiaFJ3TFR4Qkdsc3BsS0pmdTNmWWQ0b1NWMVN5VkZhUjNMN1Nrc180ekxkQzNxMGRHT1paTmx3UHdKYWpqeFBIYml4UQ?oc=5",
+    "source": "GameWith",
+    "snippet": "",
+    "ts": "2026-12-30T02:37:18+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
+    "id": "d0765ad75ceb8689",
+    "title": "【ぽこあポケモン】DLC第2弾のストーリー攻略｜どきどきデコレーション【ぽこポケ】",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5sTHlVSGVjUVZWOVVlWm8yOWItVUYwTWxDdmphdEZTbEhGMTdVRzB4MDJqWDNTM3RKZExXX2hycFMyTk5vMDlHNk54MmFVeThS?oc=5",
+    "source": "GameWith",
+    "snippet": "",
+    "ts": "2026-12-30T00:33:25+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
+    "id": "e7d2fa151b1f2142",
+    "title": "【ぽこあポケモン】ばえるおおきなおとしものの場所と中身一覧(全4個)【ぽこポケ】",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9zbjI2OGM5ajU4b1hYY2lsNVpnQml2cVZGMnF2QVpuZ3o4OF9DNlE1cDlZTzZHYzlKRHpFM1hmTklqdURNMjRqSFpaMU5MRU9H?oc=5",
+    "source": "GameWith",
+    "snippet": "",
+    "ts": "2026-12-29T20:39:25+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
    {
     "id": "98fa36fa824d5ffc",
     "title": "【ぽこあポケモン】DLC追加生息地図鑑一覧【ぽこポケ】",
@@ -603,17 +493,6 @@
     "summary": ""
    },
    {
-    "id": "d0765ad75ceb8689",
-    "title": "【ぽこあポケモン】DLC第2弾のストーリー攻略｜どきどきデコレーション【ぽこポケ】",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5sTHlVSGVjUVZWOVVlWm8yOWItVUYwTWxDdmphdEZTbEhGMTdVRzB4MDJqWDNTM3RKZExXX2hycFMyTk5vMDlHNk54MmFVeThS?oc=5",
-    "source": "GameWith",
-    "snippet": "",
-    "ts": "2026-12-29T10:09:38+00:00",
-    "type": "news",
-    "guide": true,
-    "summary": ""
-   },
-   {
     "id": "3af3f66d336a4418",
     "title": "【ぽこあポケモン】さつえいステージが有能すぎた！ツタやくさが簡単に手に入るよ #ぽこポケ #shorts - YouTube",
     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9GSFVVY3RJaG1VMV9nZmNKU0FQVmlaMGQ0TzVwZEpuOWEtNWlsUnZOaUctWHV3cVUxSTY4?oc=5",
@@ -653,6 +532,17 @@
     "source": "GameWith",
     "snippet": "",
     "ts": "2026-12-29T06:29:03+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
+    "id": "da89dbf8f7ce162f",
+    "title": "【ぽこあポケモン】バケッチャのキャンディあつめの攻略と進め方【ぽこポケ】",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9NT2pzODdIS2NhWTR2X3NmM0N1c0luQXF4RWk1aEVKajZBdmRMTWpDb0QxOGgtMU82d0RFT0hIYzVjcXlQNERGTFVSRmFEbDhl?oc=5",
+    "source": "GameWith",
+    "snippet": "",
+    "ts": "2026-12-29T04:59:22+00:00",
     "type": "news",
     "guide": true,
     "summary": ""
@@ -757,12 +647,23 @@
     "summary": ""
    },
    {
-    "id": "8ebfe72a45b7783a",
-    "title": "【ぽこあポケモン】あわシューターの入手方法と使い道【ぽこポケ】",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9mUGk1S3VYdklNenRqenVUTE9fdzIzNzZDNm52M3NweWZWOGtSb3RycFpEMWVvMW5IMW1mNkxxVndmLU1MQkZ3ZmJGeTNrX0h5?oc=5",
+    "id": "936313744935aa5d",
+    "title": "【ぽこあポケモン】ゆきのパーティーなべの入手方法と使い道【ぽこポケ】",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE00VERIa1RUaWk2Q3hZYnUxVGZrWVNKQ0NlWTFyZUFYaGhCVmRIT0xBY3p2eUROOUF2T0dwdFFkU3ZnSkpNNEtOeFV0WXd0OUFR?oc=5",
     "source": "GameWith",
     "snippet": "",
-    "ts": "2026-12-29T03:38:59+00:00",
+    "ts": "2026-12-29T03:39:03+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
+    "id": "289356a079866859",
+    "title": "【ぽこあポケモン】ちいさなステージだいの入手方法と使い道【ぽこポケ】",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE50N0N4SUVRNnNOclotMW9IY0xhWWpBRW9zOXNpd3Rqb3dhUWZlbWVoSzEtNlZCN2JNU0VQOTlJYjJvQXRIVHpoWXdYOEFYUFpp?oc=5",
+    "source": "GameWith",
+    "snippet": "",
+    "ts": "2026-12-29T03:38:57+00:00",
     "type": "news",
     "guide": true,
     "summary": ""
@@ -790,6 +691,17 @@
     "summary": ""
    },
    {
+    "id": "769984ead1b7c3ec",
+    "title": "【ぽこあポケモン】マホミルの生息地と得意なこと【ぽこポケ】",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCcTJaZ24tZ2NmZU05SWJKZl82T0V1YTktSXdlVkI1WUNiM1AxTEdEVnBBaFdwbXdfcjN6bVF3ZkkzaE9iMGVXSHVqVGVldTlU?oc=5",
+    "source": "GameWith",
+    "snippet": "",
+    "ts": "2026-12-29T03:24:29+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
     "id": "13609fa6a31c9119",
     "title": "【ぽこあポケモン】マフォクシーの生息地と得意なこと【ぽこポケ】",
     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4yRWUxX29vMkhnM1lhdDVwcjZWS21jdENaTkNzbE1xTzBCR0poWWZweHkxR2o0SS1KdjV3UmJveVhrWkp4RWZJSGdLUkxpYXVz?oc=5",
@@ -810,106 +722,95 @@
     "type": "news",
     "guide": true,
     "summary": ""
-   },
-   {
-    "id": "1a27ed74a8c86a7a",
-    "title": "【ぽこあポケモン】DLC第2弾の追加ポケモン一覧(全20種)｜どきどき図鑑【ぽこポケ】",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA2TF9UUVM1NEZqb2J5c0tiRjMxLWVldWZMSHBWNmpIYlNEbG5yTGlfX0gwTWlIRFZsc2RpNFdLZW1Cb2R3SEd6NEd1M1dEOFRM?oc=5",
-    "source": "GameWith",
-    "snippet": "",
-    "ts": "2026-12-29T01:21:01+00:00",
-    "type": "news",
-    "guide": true,
-    "summary": ""
-   },
-   {
-    "id": "d3ceb3503d339f80",
-    "title": "【きょうから】『ぽこ あ ポケモン』プチケーキ9種ほか、銀座コージーコーナーで7・31より限定販売",
-    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1zc0NSRUc1NFF0MXBQMUFuS0FfTHJuVXBuRGlmQmVFenVHbFhqaFU3dnpDMHUzV0w5cFdRSW5MTVdwMHhaNVNCY25LZ1J2dnl0UE9uTWFGak1qTTV3T29qbFNqTQ?oc=5",
-    "source": "山陽新聞",
-    "snippet": "",
-    "ts": "2026-12-28T22:25:19+00:00",
-    "type": "news",
-    "guide": false,
-    "summary": ""
-   },
-   {
-    "id": "3caa632d9733c59f",
-    "title": "『ぽこ あ ポケモン エキスパンションパス』第2弾の最新映像公開！ちょっぴりかわったすがたのマホイップが登場",
-    "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBPTjhjSUdnTWwwaWFOclV1YzJuYWhTdkpWTDVVTV9vcUgxcHplVGlxVWppUGxBVlRncHU1QmdETzlHNFRI?oc=5",
-    "source": "gamebiz【ゲームビズ】",
-    "snippet": "",
-    "ts": "2026-12-28T14:06:20+00:00",
-    "type": "news",
-    "guide": false,
-    "summary": ""
-   },
-   {
-    "id": "f103205021e42aa4",
-    "title": "【ぽこあポケモン】イベント新家具×カウントダウン花火台アレンジ４選【10×10クリエイト】",
-    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBldjFIT2Noa1lMT041bzNSUHp6czN5bUZRbW1iWUdLeE14ZktwYmpmNVFuM243aXRwRmZz?oc=5",
-    "source": "Howl.Link",
-    "snippet": "",
-    "ts": "2026-12-28T13:00:27+00:00",
-    "type": "news",
-    "guide": false,
-    "summary": ""
-   },
-   {
-    "id": "e7d2fa151b1f2142",
-    "title": "【ぽこあポケモン】ばえるおおきなおとしものの場所と中身一覧(全4個)【ぽこポケ】",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9zbjI2OGM5ajU4b1hYY2lsNVpnQml2cVZGMnF2QVpuZ3o4OF9DNlE1cDlZTzZHYzlKRHpFM1hmTklqdURNMjRqSFpaMU5MRU9H?oc=5",
-    "source": "GameWith",
-    "snippet": "",
-    "ts": "2026-12-28T12:26:09+00:00",
-    "type": "news",
-    "guide": true,
-    "summary": ""
-   },
-   {
-    "id": "da89dbf8f7ce162f",
-    "title": "【ぽこあポケモン】バケッチャのキャンディあつめの攻略と進め方【ぽこポケ】",
-    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9NT2pzODdIS2NhWTR2X3NmM0N1c0luQXF4RWk1aEVKajZBdmRMTWpDb0QxOGgtMU82d0RFT0hIYzVjcXlQNERGTFVSRmFEbDhl?oc=5",
-    "source": "GameWith",
-    "snippet": "",
-    "ts": "2026-12-28T06:31:03+00:00",
-    "type": "news",
-    "guide": true,
-    "summary": ""
-   },
-   {
-    "id": "d729659ed3d82165",
-    "title": "任天堂、2026年の年間ダウンロードランキングを発表…Switch2は『ぽこ あ ポケモン』、Switchは『リズム天国 ミラクルスターズ』が首位",
-    "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9RQ09zNDRRR3UyMUVOOG02WUVtdmN4am03X000eUNRRzNaeHk4ZnpmaTUtLVo2Ym5QS3pZNEtnOHVsQl9n?oc=5",
-    "source": "gamebiz【ゲームビズ】",
-    "snippet": "",
-    "ts": "2026-12-28T05:32:00+00:00",
-    "type": "news",
-    "guide": true,
-    "summary": ""
    }
   ],
   "champions": [
    {
-    "id": "8020a013ea8a8850",
-    "title": "【ポケモンチャンピオンズ】ダブルバトル使用率ランキング",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5EWkNlM19Sc19tUF8xWFFrZXk4T0ZWanFHaHk4Q2pRWW5qeVdIRG9icHMtOHNOOV9iZ2Z2Wi00OFBCdjg3VkJnaFAyQVNlWG5Cdl9mNXdJMA?oc=5",
+    "id": "976a4e83fce5db95",
+    "title": "【ポケモンチャンピオンズ】サーフゴーの育成論と対策・パーティ",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9YRmZyR3NuaDllX3Q1THgtV3BSbENvTVRWbDA3dEV5VFF6VThENnVXVE9xSzY3S0daTzhfVkhPam5RbnpjWjNDQWhFLVJ3VjhIRHQyUks0MA?oc=5",
     "source": "GameWith",
     "snippet": "",
-    "ts": "2026-12-29T13:49:09+00:00",
+    "ts": "2026-12-30T04:08:08+00:00",
     "type": "news",
     "guide": true,
     "summary": ""
    },
    {
-    "id": "6fa2cb7c5e42a368",
-    "title": "【ポケモンチャンピオンズ】元ポケモン廃人の戦術がぶっ飛びすぎている件www【2026年総集編】",
-    "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9zcHpsZkJnb0pYMFk2SVlSTDZyZ0ZiX1IxbDJBNW4tVTAxb0V5Ul9QX1MydU1IMS1EX0FtZzJQXzVhUQ?oc=5",
-    "source": "YouTube",
+    "id": "22aa250d532c8b4f",
+    "title": "【ポケモンチャンピオンズ】メガボーマンダの育成論と対策・パーティ",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1SSlY3Sm1haHVkT05rYTlWNkFjVzI0LTQtY0NseEt3NVdsM2I1TG1Cb00ydUpnbXIxaUJHdlF1dTkzWVk4MmhkajdnVWlvRUNwMzRsQXhiaw?oc=5",
+    "source": "GameWith",
     "snippet": "",
-    "ts": "2026-12-29T12:21:12+00:00",
+    "ts": "2026-12-30T04:05:02+00:00",
     "type": "news",
-    "guide": false,
+    "guide": true,
+    "summary": ""
+   },
+   {
+    "id": "7485327755da3228",
+    "title": "【ポケモンチャンピオンズ】セグレイブの育成論と対策・パーティ",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9oWHd2LUJLRWVlUGZnZEpmMVM3V2VDcnljbENMTVE1NzR2ZlZURVc4VC1Gd0tlaUdheDViUTlTanNMUHk1YmZwT1ZJR051SVdWblNIWWpKdw?oc=5",
+    "source": "GameWith",
+    "snippet": "",
+    "ts": "2026-12-30T03:56:27+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
+    "id": "184031f7c9a1501b",
+    "title": "【ポケモンチャンピオンズ】メガグソクムシャの育成論と対策・パーティ",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1nYjgxb0tmbmp2SmNLRjJ0TEVscE9FWWdTWS0wSzFva1R3dVE5ZWotWEt4MURPRE1ZTm1NYUNyNjE4MUR6blZjTEJHNVEzQVJRcV9lbkxyYw?oc=5",
+    "source": "GameWith",
+    "snippet": "",
+    "ts": "2026-12-30T03:56:13+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
+    "id": "9de2b2de5e55eb4d",
+    "title": "【ポケモンチャンピオンズ】ラティオスの育成論と対策",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6aklkTms2TmhkcTZ6a29HNlJ6OHZKRzRUYVFOdURHcFY3YUloTnh0MWJBVWx2VmpjNDBsOEtBMEZyQlJramtZNzB4b2J6MlNnc3ItNE5nbw?oc=5",
+    "source": "GameWith",
+    "snippet": "",
+    "ts": "2026-12-30T01:07:12+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
+    "id": "78750082d7be669c",
+    "title": "【ポケモンチャンピオンズ】ヒードランの育成論と対策・パーティ",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9EWHZLbXEzN3gwY3hUd25uM1VfZDBXTHJhT01KejVyTHFXZUJCTGswU1I1V3hKRE56RUdybE5XNFdvckFoc2VYeUNhdlo5SFNQNHdFQTI2RQ?oc=5",
+    "source": "GameWith",
+    "snippet": "",
+    "ts": "2026-12-29T19:57:09+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
+    "id": "1e3a53fc0c8daeb0",
+    "title": "【ポケモンチャンピオンズ】レジエレキの育成論と対策・パーティ",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Ea21WbVNXOVZmS0Jvc2dNZ2NqN3YtNjdEZGx2c095VXk4MnhVd0MybFowblFydWhaa1ZlWFc2eHdGaEFPbDAyQ3R2TW5qV2pIZW9jaG5vMA?oc=5",
+    "source": "GameWith",
+    "snippet": "",
+    "ts": "2026-12-29T17:47:08+00:00",
+    "type": "news",
+    "guide": true,
+    "summary": ""
+   },
+   {
+    "id": "926fda40227c83d2",
+    "title": "【ポケモンチャンピオンズ】ゴリランダーの育成論と対策・パーティ",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1KOGVoM0VZUlFQVXpzOGozQ0Z6cUdmblo3TFBNZGktMk5wbENET0wxdHN4N2ZseDBUNjBBZG9rd1dUOVBRSXhLb1BSZjBoeFZ3aGZEcHdRUQ?oc=5",
+    "source": "GameWith",
+    "snippet": "",
+    "ts": "2026-12-29T17:08:15+00:00",
+    "type": "news",
+    "guide": true,
     "summary": ""
    },
    {
@@ -968,23 +869,12 @@
     "summary": ""
    },
    {
-    "id": "1e3a53fc0c8daeb0",
-    "title": "【ポケモンチャンピオンズ】レジエレキの育成論と対策・パーティ",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Ea21WbVNXOVZmS0Jvc2dNZ2NqN3YtNjdEZGx2c095VXk4MnhVd0MybFowblFydWhaa1ZlWFc2eHdGaEFPbDAyQ3R2TW5qV2pIZW9jaG5vMA?oc=5",
+    "id": "dc251f5ceb378810",
+    "title": "【ポケモンチャンピオンズ】レジアイスの育成論と対策",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1TWGdjdk5RT2lxekh2RVowMlFuV2hna0o4TGVsZGZic2d6U2lveHJUZUN2c3M3NXJ0aVRUdW5nekJWbjZSTm1KWWJsdXZ3YmhEVzI0UmZsVQ?oc=5",
     "source": "GameWith",
     "snippet": "",
-    "ts": "2026-12-29T08:05:03+00:00",
-    "type": "news",
-    "guide": true,
-    "summary": ""
-   },
-   {
-    "id": "9de2b2de5e55eb4d",
-    "title": "【ポケモンチャンピオンズ】ラティオスの育成論と対策",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6aklkTms2TmhkcTZ6a29HNlJ6OHZKRzRUYVFOdURHcFY3YUloTnh0MWJBVWx2VmpjNDBsOEtBMEZyQlJramtZNzB4b2J6MlNnc3ItNE5nbw?oc=5",
-    "source": "GameWith",
-    "snippet": "",
-    "ts": "2026-12-29T07:05:24+00:00",
+    "ts": "2026-12-29T07:08:08+00:00",
     "type": "news",
     "guide": true,
     "summary": ""
@@ -1034,28 +924,6 @@
     "summary": ""
    },
    {
-    "id": "78750082d7be669c",
-    "title": "【ポケモンチャンピオンズ】ヒードランの育成論と対策・パーティ",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9EWHZLbXEzN3gwY3hUd25uM1VfZDBXTHJhT01KejVyTHFXZUJCTGswU1I1V3hKRE56RUdybE5XNFdvckFoc2VYeUNhdlo5SFNQNHdFQTI2RQ?oc=5",
-    "source": "GameWith",
-    "snippet": "",
-    "ts": "2026-12-29T06:53:43+00:00",
-    "type": "news",
-    "guide": true,
-    "summary": ""
-   },
-   {
-    "id": "976a4e83fce5db95",
-    "title": "【ポケモンチャンピオンズ】サーフゴーの育成論と対策・パーティ",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9YRmZyR3NuaDllX3Q1THgtV3BSbENvTVRWbDA3dEV5VFF6VThENnVXVE9xSzY3S0daTzhfVkhPam5RbnpjWjNDQWhFLVJ3VjhIRHQyUks0MA?oc=5",
-    "source": "GameWith",
-    "snippet": "",
-    "ts": "2026-12-29T06:51:56+00:00",
-    "type": "news",
-    "guide": true,
-    "summary": ""
-   },
-   {
     "id": "a6fcc7c843178622",
     "title": "【ポケモンチャンピオンズ】カラミンゴの育成論と対策",
     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE05cU5lcFdacmREUnozUTJLTWlwOUJsNXh5dF9zRDk5dGhuMndYRmZ2Yk5lUzFiamF5cDM0dUhpQ1VsdzdBOWkwYVJUYzhtekZfLXE2cHM3VQ?oc=5",
@@ -1073,17 +941,6 @@
     "source": "GameWith",
     "snippet": "",
     "ts": "2026-12-29T06:51:32+00:00",
-    "type": "news",
-    "guide": true,
-    "summary": ""
-   },
-   {
-    "id": "926fda40227c83d2",
-    "title": "【ポケモンチャンピオンズ】ゴリランダーの育成論と対策・パーティ",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1KOGVoM0VZUlFQVXpzOGozQ0Z6cUdmblo3TFBNZGktMk5wbENET0wxdHN4N2ZseDBUNjBBZG9rd1dUOVBRSXhLb1BSZjBoeFZ3aGZEcHdRUQ?oc=5",
-    "source": "GameWith",
-    "snippet": "",
-    "ts": "2026-12-29T06:50:48+00:00",
     "type": "news",
     "guide": true,
     "summary": ""
@@ -1166,34 +1023,12 @@
     "summary": ""
    },
    {
-    "id": "22aa250d532c8b4f",
-    "title": "【ポケモンチャンピオンズ】メガボーマンダの育成論と対策・パーティ",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1SSlY3Sm1haHVkT05rYTlWNkFjVzI0LTQtY0NseEt3NVdsM2I1TG1Cb00ydUpnbXIxaUJHdlF1dTkzWVk4MmhkajdnVWlvRUNwMzRsQXhiaw?oc=5",
+    "id": "383236092aa4729a",
+    "title": "【ポケモンチャンピオンズ】メガラグラージの育成論と対策・パーティ",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBuYWlpR2tiMzc3T1Q0Wk9ONWhiNTJTcUs5Ym01TGxwc0ZhcFNJWWdSZlhRMVBGa2liSDFPWktpNDFfWG5FNHVsNFdqa0VUWW4yYktMOGNaMA?oc=5",
     "source": "GameWith",
     "snippet": "",
-    "ts": "2026-12-29T06:48:10+00:00",
-    "type": "news",
-    "guide": true,
-    "summary": ""
-   },
-   {
-    "id": "7485327755da3228",
-    "title": "【ポケモンチャンピオンズ】セグレイブの育成論と対策・パーティ",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9oWHd2LUJLRWVlUGZnZEpmMVM3V2VDcnljbENMTVE1NzR2ZlZURVc4VC1Gd0tlaUdheDViUTlTanNMUHk1YmZwT1ZJR051SVdWblNIWWpKdw?oc=5",
-    "source": "GameWith",
-    "snippet": "",
-    "ts": "2026-12-29T06:47:11+00:00",
-    "type": "news",
-    "guide": true,
-    "summary": ""
-   },
-   {
-    "id": "184031f7c9a1501b",
-    "title": "【ポケモンチャンピオンズ】メガグソクムシャの育成論と対策・パーティ",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1nYjgxb0tmbmp2SmNLRjJ0TEVscE9FWWdTWS0wSzFva1R3dVE5ZWotWEt4MURPRE1ZTm1NYUNyNjE4MUR6blZjTEJHNVEzQVJRcV9lbkxyYw?oc=5",
-    "source": "GameWith",
-    "snippet": "",
-    "ts": "2026-12-29T06:47:07+00:00",
+    "ts": "2026-12-29T06:44:39+00:00",
     "type": "news",
     "guide": true,
     "summary": ""
@@ -1223,6 +1058,17 @@
   ],
   "mainline": [
    {
+    "id": "c909ea386fef2e5f",
+    "title": "ユニクロ「ポケモン UT」新作は“生態調査”がテーマ！全10デザインが2027年4月下旬に販売予定",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JZ1RqV3JEUHB6dXdRUHdmNlFzNGswaTVHYVQwSldFTWp6cHZEZ2Q5STB0QmV5Nm4zamtvQTVKNGllSmwtMTlQVlA0NFdrbHFRTDBhNHEtcmJaUQ?oc=5",
+    "source": "にじめん",
+    "snippet": "",
+    "ts": "2026-12-27T06:14:33+00:00",
+    "type": "news",
+    "guide": false,
+    "summary": ""
+   },
+   {
     "id": "7e5522293a883110",
     "title": "ユニクロの『ポケモン』新作UTにワクワク！図鑑みたいなイーブイの進化図、暗闇から覗くゲンガーなど“生態調査・研究”テーマの全10デザイン",
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBmQ2JMZDMtSzRvdHhwa0JsSkQwdkJaZHFQVEd6Y2ZRRmt3SUxKOFhOTC02RWR3dFBRMlNtSnJnWXFmNngtU21vN3gwNXcxV2tnZ0dwYnc4M3o1VGxRZGlaT1QxUzhOYVFoenc?oc=5",
@@ -1245,17 +1091,6 @@
     "summary": ""
    },
    {
-    "id": "255add8871158657",
-    "title": "アニメ「ポケモン」の配信はどこ？見放題のシリーズ4作と劇場版",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBBUVlTUDVrc3RvRFltdVJvTlBQSU9ob2xOcml1VGx5NEY2akR1ZVd0VW9lNmliQy0yOG9uN2pxX3VUTHk4eWljdXRza0JRbHl6U1Y1cHRuX09VRjZPelJRNmdOZUxMeDRXUmZTbWpzbw?oc=5",
-    "source": "アットエス",
-    "snippet": "",
-    "ts": "2026-12-24T08:00:00+00:00",
-    "type": "news",
-    "guide": false,
-    "summary": ""
-   },
-   {
     "id": "561daca369bd0e9a",
     "title": "【ポケモンZA】セーブの仕方とバックアップのやり方｜オートセーブは解除できる？【ポケモンレジェンズZA】",
     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9MbzFqNW1mY1J3dzhpa2pXMjZjd256aGRZU05xTjd0S2pOQVJ6N0pjVG5sRktPdGRPMEN6R1c2YkhFbEh6bnc3MHE1MHhLUQ?oc=5",
@@ -1273,17 +1108,6 @@
     "source": "GameWith",
     "snippet": "",
     "ts": "2026-12-23T12:30:05+00:00",
-    "type": "news",
-    "guide": true,
-    "summary": ""
-   },
-   {
-    "id": "76ab646a14997d76",
-    "title": "【ポケモンZA】ワイルドゾーン2のポケモンの出現場所【ポケモンレジェンズZA】",
-    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5JaW5xYmhtTVBQQlVZeU5zMldtLU5qUUFMWnVnYUE3eXRHZnNCSEo4clNtWDI0NHJLRzRjaTF5QVFEYzFwYXFZMWtwNzgwdw?oc=5",
-    "source": "GameWith",
-    "snippet": "",
-    "ts": "2026-12-22T02:46:09+00:00",
     "type": "news",
     "guide": true,
     "summary": ""
@@ -1385,85 +1209,6 @@
     "ts": "2026-12-19T08:00:00+00:00",
     "type": "news",
     "guide": true,
-    "summary": ""
-   }
-  ],
-  "other": [
-   {
-    "id": "82e151d24375d016",
-    "title": "【公式】ポケモンとどこいく！？ 見逃し配信 12/27（日）",
-    "link": "https://www.youtube.com/watch?v=DwjUCs8zDnQ",
-    "source": "ポケモン公式YouTube",
-    "snippet": "期間限定で、ポケモンバラエティ番組「ポケモンとどこいく！？」を見逃し配信中！\n\nポケどこ初登場のモナキがキテルグマの可愛らしさとパワーを競うゲームで大暴走!?\nさらにオードリーの春日さんと『ぽこ あ ポケモン』のデカヌチャン（おやかた）のようにハンマーを使いこなせるかチャレンジするよ。\n\n1月10日（日）朝8時30分までの公開だよ！\n※終了日時は予告なく変更になる場合がございます。\n\nポケモンたちといっしょに、“どこいこっカー”でいろいろな世界へ遊びに行く番組「ポケどこ」！\nポケモンが大好きな人も、これからポケモンのことにくわしくなりたい “ポケビギナー” の人も、みんないっしょに遊びに行こう",
-    "ts": "2026-12-26T23:30:24+00:00",
-    "type": "video",
-    "guide": false,
-    "summary": ""
-   },
-   {
-    "id": "038f5280a876aaa5",
-    "title": "【公式】『ポケポケ』毎週土曜日はスペシャルパックの日",
-    "link": "https://www.youtube.com/shorts/aC0qOZdgW_c",
-    "source": "ポケモン公式YouTube",
-    "snippet": "今週も忘れずに開封してゲットしよう！\nパートナーのカードは全部で27枚だよ。\nお気に入りはどれかな？",
-    "ts": "2026-12-26T01:00:04+00:00",
-    "type": "video",
-    "guide": false,
-    "summary": ""
-   },
-   {
-    "id": "6d6bc90459981ca2",
-    "title": "【公式】『ポケットモンスター ウインド・ウェーブ』のはじまりの3匹を紹介！",
-    "link": "https://www.youtube.com/shorts/TkkyhsZd3rA",
-    "source": "ポケモン公式YouTube",
-    "snippet": "『ポケットモンスター ウインド・ウェーブ』のはじまりの3匹が勢揃い！\nキミはどのポケモンをえらぶ？",
-    "ts": "2026-12-25T09:00:39+00:00",
-    "type": "video",
-    "guide": false,
-    "summary": ""
-   },
-   {
-    "id": "e8808f3391be3f33",
-    "title": "【公式】ポケモンたちが上に向かってハイポーズ",
-    "link": "https://www.youtube.com/shorts/6qIpEG5NIG8",
-    "source": "ポケモン公式YouTube",
-    "snippet": "上に向かってポーズをするポケモンたちを捉えたよ。\n#ポケモン30周年 #のと里山ポケモン・ウィズ・ユー空港 #ポケモン #Pokémon #Pokemon",
-    "ts": "2026-12-22T09:00:01+00:00",
-    "type": "video",
-    "guide": false,
-    "summary": ""
-   },
-   {
-    "id": "3714cd8b71b01b59",
-    "title": "【公式】ポケモンボドゲくらぶ 年末年始TVCM 2026年篇",
-    "link": "https://www.youtube.com/watch?v=82uk3ZCvYRM",
-    "source": "ポケモン公式YouTube",
-    "snippet": "年末年始はポドゲしよう！\n「ポケモンボドゲくらぶ」でおなじみのポケモンのボードゲームの新CMだよ！\n「お前、もしかしてロケット団？」や『ポケモンシュシュシュ！』など、年末年始はお友だちや家族とポドゲでたくさん盛り上がろう！\n\n販売場所・販売方法などは、こちらからチェックしてね。\nhttps://www.pokemon.co.jp/boardgame/\n\n #ポケモン #ポケモンボドゲくらぶ\n\n-----\nチャンネル登録はこちら\nhttp://www.youtube.com/user/PokemonCoJp?sub_confirmation=1\n\n【ポケモンの最新情報をチェック！】\n■オフィシャ",
-    "ts": "2026-12-21T02:00:08+00:00",
-    "type": "video",
-    "guide": false,
-    "summary": ""
-   },
-   {
-    "id": "1507a7fc12f91179",
-    "title": "【公式】アニメ「ポケットモンスター」新シーズン 特報",
-    "link": "https://www.youtube.com/watch?v=pfKHv7hxPcY",
-    "source": "ポケモン公式YouTube",
-    "snippet": "アニメ「ポケットモンスター」リコとロイの冒険の新シーズンが、2027年10月から放送予定！\n\nそしてアニメ「ポケットモンスター」シリーズの放送30周年を記念して、\nテレビアニメ「ポケットモンスター リサーチ！ピカピカ」が、\nテレ東系にて2027年1月8日(金)よる6時55分から放送開始！\n※一部地域では放送日時が異なります\n\nアニポケは各配信サービスで配信中！\n▼動画配信サービス一覧はこちら\nhttps://www.youtube.com/redirect?event=video_description&redir_token=QUlxb01IWTBWV3JVOTFhR1VIY1ZFNm03a",
-    "ts": "2026-12-18T10:25:38+00:00",
-    "type": "video",
-    "guide": false,
-    "summary": ""
-   },
-   {
-    "id": "0a6b3c9d411a060b",
-    "title": "【公式】「ポケモン動画図鑑」No.0909 ホゲータ",
-    "link": "https://www.youtube.com/watch?v=72_YgxsVa8s",
-    "source": "ポケモン公式YouTube",
-    "snippet": "ポケモン一匹一匹の生態を描くショートアニメ「ポケモン動画図鑑」。\nさまざまなポケモンの日常や、思わぬすがたを知ることができるシリーズだよ。\n\n今回はホゲータのお話だよ。\nポケモンの新しい魅力を発見してみてね。\n\n■制作スタジオ：\n杭州時七羽墨文化創意有限公司\n\n#ポケモン動画図鑑\n\n-----\nチャンネル登録はこちら\nhttp://www.youtube.com/user/PokemonCoJp?sub_confirmation=1\n\n【ポケモンの最新情報をチェック！】\n■オフィシャルサイト\nhttps://www.pokemon.co.jp/\n■X\nhttps://twitter.com/p",
-    "ts": "2026-12-18T04:00:23+00:00",
-    "type": "video",
-    "guide": false,
     "summary": ""
    }
   ]
